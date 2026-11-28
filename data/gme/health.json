@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-27T19:13:21.083Z",
+  "lastAttemptAt": "2026-11-28T19:10:20Z",
   "lastSuccessfulSnapshotAt": "2026-11-27T19:13:21.083Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Used the explicitly timed Stock Analysis/S&P completed session; documented price/high divergence from ChartExchange and verified the NYSE early close. Rechecked the November 13 delayed short count. The visible Cboe options subset, representative borrow and complete issuer/SEC supply coverage were not sufficient for fresh observations. Preserved their prior evidence/timestamps.",
+  "summary": "Saturday check: the November 27 shortened-session close and delayed November 13 short count were corroborated, but vendor volumes differed slightly and there was no new session. The visible Cboe view did not support a fresh attributable options observation; SEC and issuer views did not support a complete supply and event refresh. The available single-broker borrow indication is not market-wide. Preserved all observations, successful retrieval times and prior classification.",
   "providers": [
     {
       "key": "market",
