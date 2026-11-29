@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-28T19:10:20Z",
+  "lastAttemptAt": "2026-11-29T19:57:31Z",
   "lastSuccessfulSnapshotAt": "2026-11-27T19:13:21.083Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Saturday check: the November 27 shortened-session close and delayed November 13 short count were corroborated, but vendor volumes differed slightly and there was no new session. The visible Cboe view did not support a fresh attributable options observation; SEC and issuer views did not support a complete supply and event refresh. The available single-broker borrow indication is not market-wide. Preserved all observations, successful retrieval times and prior classification.",
+  "summary": "Sunday check: reconfirmed the November 27 close in the S&P series and the November 13 delayed short-interest count, which is now older than the 15-day freshness window. No new trading session. The available Cboe, SEC and issuer views did not support a full options, filings or event refresh, and single-broker borrow is not market-wide. Kept the last valid snapshot, observations and provider success times.",
   "providers": [
     {
       "key": "market",
@@ -28,7 +28,7 @@
     },
     {
       "key": "short_interest",
-      "status": "OK",
+      "status": "STALE",
       "lastSuccessAt": "2026-11-27T19:13:21.083Z"
     },
     {
