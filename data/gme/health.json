@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-29T19:57:31Z",
+  "lastAttemptAt": "2026-11-30T19:09:37Z",
   "lastSuccessfulSnapshotAt": "2026-11-27T19:13:21.083Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Sunday check: reconfirmed the November 27 close in the S&P series and the November 13 delayed short-interest count, which is now older than the 15-day freshness window. No new trading session. The available Cboe, SEC and issuer views did not support a full options, filings or event refresh, and single-broker borrow is not market-wide. Kept the last valid snapshot, observations and provider success times.",
+  "summary": "November 30: market readings were intraday; the complete Nasdaq session was not yet available. Cboe did not expose a verifiable dated options payload. SEC's November 25 filing records dismissal of the cited claims as to the named plaintiff, not new issuance, and GameStop's newsroom was checked. The November 13 short-interest settlement remains delayed and outside the freshness gate; the accessible borrow shows single-broker inventory, not broad current borrow stress. Preserved the last valid snapshot and every provider success time.",
   "providers": [
     {
       "key": "market",
-      "status": "OK",
+      "status": "STALE",
       "lastSuccessAt": "2026-11-27T19:13:21.083Z"
     },
     {
@@ -18,12 +18,12 @@
     },
     {
       "key": "sec",
-      "status": "FAILED",
+      "status": "OK",
       "lastSuccessAt": "2026-11-11T19:56:00Z"
     },
     {
       "key": "company",
-      "status": "FAILED",
+      "status": "OK",
       "lastSuccessAt": "2026-11-11T19:56:00Z"
     },
     {
