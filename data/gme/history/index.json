@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T19:13:21.083Z",
+  "updatedAt": "2026-12-01T19:29:08Z",
   "entries": [
+    {
+      "date": "2026-12-01",
+      "state": "DORMANT",
+      "previousState": "DORMANT",
+      "transitionKind": "ROUTINE_UPDATE",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "November 30 completed session; short interest is stale, no verified forced buying",
+      "snapshot": "2026-12-01.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-11-27",
       "state": "DORMANT",

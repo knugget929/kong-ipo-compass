@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 16,
+  "revision": 17,
   "symbol": "GME",
-  "observedAt": "2026-11-27T19:13:21.083Z",
-  "snapshotDate": "2026-11-27",
+  "observedAt": "2026-12-01T19:29:08Z",
+  "snapshotDate": "2026-12-01",
   "state": {
     "key": "DORMANT",
     "level": 0,
@@ -15,14 +15,14 @@
     "confidence": {
       "key": "MEDIUM",
       "label": "Medium",
-      "reason": "One important mechanism remains unavailable."
+      "reason": "Coverage is broad, but at least one structural signal is delayed or stale."
     },
     "previous": "DORMANT",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "November 27 early close was $26.34 (−2.34%) in the S&P historical series. Delayed November 13 short interest remains below the positioning gate; current options and borrow stress remain unverified."
+    "summary": "November 30 closed at $25.57 on 7.99 million shares. The last November 13 short-interest reading remains below the threshold and is now outside the 15-day freshness gate; fresh options and representative borrow were not verified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The shortened session cannot identify a forced buyer. Short-position reporting remains delayed; the options and borrow limitations still apply.",
+  "interpretation": "The completed session does not identify forced buying. Reported short interest is delayed and outside the freshness gate; expired options data, representative borrow and new issuer or regulatory evidence were not refreshed.",
   "engineInputs": {
     "attention": {
       "abnormal": false
@@ -31,7 +31,7 @@
       "positioningElevated": false,
       "positioningRising": false,
       "directCoveringEvidence": false,
-      "fresh": true
+      "fresh": false
     },
     "borrow": {
       "stressed": null,
@@ -57,22 +57,27 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 26.34,
-    "dayChangePct": -2.3359288097886455,
-    "dayVolume": 3025658,
-    "referenceAverageVolume": 6982736.3,
-    "relativeVolume": 0.43330549372170907,
-    "monthToDateChangePct": 8.708212959141548,
-    "sessionHigh": 27.09,
-    "sessionLow": 26.16,
-    "volumePercentile20": 0,
-    "absoluteReturnPercentile20": 0.7368421052631579,
+    "last": 25.57,
+    "dayChangePct": -2.9233105542900484,
+    "dayVolume": 7988951,
+    "referenceAverageVolume": 6885914.3,
+    "relativeVolume": 1.160187398788858,
+    "monthToDateChangePct": 5.530334296326878,
+    "sessionHigh": 26.26,
+    "sessionLow": 25.22,
+    "volumePercentile20": 0.75,
+    "absoluteReturnPercentile20": 0.7894736842105263,
     "referenceWindowSessions": 20,
     "referenceSessions": [
       {
+        "date": "2026-11-27",
+        "close": 26.34,
+        "volume": 3052457
+      },
+      {
         "date": "2026-11-25",
         "close": 26.97,
-        "volume": 6647098
+        "volume": 6647097
       },
       {
         "date": "2026-11-24",
@@ -92,7 +97,7 @@
       {
         "date": "2026-11-19",
         "close": 26.93,
-        "volume": 18265160
+        "volume": 18265159
       },
       {
         "date": "2026-11-18",
@@ -107,7 +112,7 @@
       {
         "date": "2026-11-16",
         "close": 25.6,
-        "volume": 4663043
+        "volume": 4663042
       },
       {
         "date": "2026-11-13",
@@ -122,7 +127,7 @@
       {
         "date": "2026-11-11",
         "close": 25.55,
-        "volume": 3965146
+        "volume": 3965145
       },
       {
         "date": "2026-11-10",
@@ -137,22 +142,22 @@
       {
         "date": "2026-11-06",
         "close": 25.12,
-        "volume": 5563554
+        "volume": 5563553
       },
       {
         "date": "2026-11-05",
         "close": 24.17,
-        "volume": 7169024
+        "volume": 7169023
       },
       {
         "date": "2026-11-04",
         "close": 25.14,
-        "volume": 6804894
+        "volume": 6804893
       },
       {
         "date": "2026-11-03",
         "close": 24.27,
-        "volume": 4841624
+        "volume": 4841623
       },
       {
         "date": "2026-11-02",
@@ -162,17 +167,12 @@
       {
         "date": "2026-10-30",
         "close": 24.23,
-        "volume": 9263289
-      },
-      {
-        "date": "2026-10-29",
-        "close": 24,
-        "volume": 4988888
+        "volume": 9263288
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "Use the S&P Global historical series via Stock Analysis at the official 1:00 p.m. ET early close. ChartExchange agrees on roughly 3.03M historical volume and the session low but reports a different close and high. No price or volume value shows buyer identity.",
-    "observedAt": "2026-11-27T19:13:21.083Z"
+    "note": "November 30 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 1 session was still open and is excluded; market data do not show buyer identity.",
+    "observedAt": "2026-12-01T19:29:08Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -373,11 +373,11 @@
     {
       "key": "short",
       "label": "Short pressure",
-      "condition": "Reported decline · delayed report fresh",
+      "condition": "Reported decline · delayed report stale",
       "direction": "WEAKENING",
       "status": "OBSERVED",
       "headline": "41.05M shares short at November 13, down 3.16%",
-      "interpretation": "Two delayed-data providers agree on 41,054,446 shares short as of November 13, published November 24; down 3.16% from October 30. About 8.14% of the prior SEC-reported outstanding share count, below the 20% gate. Providers use different float denominators. Fresh under the 15-day rule, not live and not evidence of covering.",
+      "interpretation": "November 13 reported short interest is outside the 15-day freshness gate. No current positioning or covering conclusion is supported.",
       "sourceIds": [
         "short-chartexchange-2026-11-13-retrieved-2026-11-25",
         "short-benzinga-2026-11-13-retrieved-2026-11-25",
@@ -409,14 +409,13 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Below abnormal thresholds",
+      "condition": "Below joint abnormal-activity gate",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "−2.34% on 0.43× the 20-session average volume",
-      "interpretation": "November 27 was a shortened session. S&P Global’s historical data gives $26.34 on 3.03M shares. Volume comparison with full sessions is not normalized for trading hours; preserve the unchanged deterministic gates.",
+      "headline": "-2.92% on 1.16× average volume",
+      "interpretation": "November 30 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 1 session was still open and is excluded; market data do not show buyer identity.",
       "sourceIds": [
-        "market-spglobal-2026-11-27",
-        "market-chartexchange-2026-11-27"
+        "market-spglobal-2026-11-30-retrieved-2026-12-01"
       ]
     },
     {
@@ -493,10 +492,10 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "No new verified covering, borrow or dealer-feedback mechanism. November 13 reported short interest remains below threshold; convertible and authorized-share capacity remain opposing context."
+      "The observed November 30 market tape does not confirm a forced-buying mechanism. November 13 reported short interest remains below the structural gate."
     ],
     "unknown": [
-      "The final price and high differ between market providers; the explicitly timed NYSE close series is used here. The full fresh options chain, representative borrow and updated warrant exercise or issuance totals remain unverified."
+      "Current options, representative borrow, and new SEC or issuer events could not be independently refreshed."
     ]
   },
   "theses": [
@@ -909,26 +908,15 @@
       "limitations": "Confirms the order and fees; does not establish new issuance, share count, repurchase, or an exercise tally."
     },
     {
-      "id": "market-spglobal-2026-11-27",
-      "name": "S&P Global Market Intelligence historical data via Stock Analysis",
+      "id": "market-spglobal-2026-11-30-retrieved-2026-12-01",
+      "name": "Stock Analysis GME historical regular-session prices and volume",
       "url": "https://stockanalysis.com/stocks/gme/history/",
       "tier": 3,
       "kind": "market",
-      "observedAt": "2026-11-27T19:13:21.083Z",
-      "effectiveAt": "2026-11-27T18:00:00Z",
+      "observedAt": "2026-12-01T19:29:08Z",
+      "effectiveAt": "2026-11-30T21:00:00Z",
       "freshness": "RECENT",
-      "limitations": "Explicit timestamp at the NYSE 13:00 ET close and a matching completed history row. The most consistent observed official-session definition."
-    },
-    {
-      "id": "market-chartexchange-2026-11-27",
-      "name": "ChartExchange GME historical session table",
-      "url": "https://chartexchange.com/symbol/nyse-gme/historical/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-11-27T19:13:21.083Z",
-      "effectiveAt": "2026-11-27T18:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "Volume roughly agrees at 3,027,771, but the provider’s closing tile is timestamped 13:18 ET and its history reports a different $26.29 close and high. Do not substitute it for the explicitly timed 13:00 ET series."
+      "limitations": "The completed November 30 and 20 prior rows come from one historical table. Other feeds use slightly different consolidated volumes. No inference of covering or dealer activity."
     }
   ]
 }
