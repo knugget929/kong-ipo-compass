@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 17,
+  "revision": 18,
   "symbol": "GME",
-  "observedAt": "2026-12-01T19:29:08Z",
-  "snapshotDate": "2026-12-01",
+  "observedAt": "2026-12-02T19:51:52Z",
+  "snapshotDate": "2026-12-02",
   "state": {
     "key": "DORMANT",
     "level": 0,
@@ -19,7 +19,7 @@
     },
     "previous": "DORMANT",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "November 30 closed at $25.57 on 7.99 million shares. The last November 13 short-interest reading remains below the threshold and is now outside the 15-day freshness gate; fresh options and representative borrow were not verified."
+    "summary": "December 1 closed at $25.61 on 6.55 million shares. The last November 13 short-interest reading remains below the threshold and remains outside the 15-day freshness gate; fresh options and representative borrow were not verified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
   "interpretation": "The completed session does not identify forced buying. Reported short interest is delayed and outside the freshness gate; expired options data, representative borrow and new issuer or regulatory evidence were not refreshed.",
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.57,
-    "dayChangePct": -2.9233105542900484,
-    "dayVolume": 7988951,
-    "referenceAverageVolume": 6885914.3,
-    "relativeVolume": 1.160187398788858,
-    "monthToDateChangePct": 5.530334296326878,
-    "sessionHigh": 26.26,
-    "sessionLow": 25.22,
-    "volumePercentile20": 0.75,
-    "absoluteReturnPercentile20": 0.7894736842105263,
+    "last": 25.61,
+    "dayChangePct": 0.15643332029722234,
+    "dayVolume": 6552028,
+    "referenceAverageVolume": 6822197.45,
+    "relativeVolume": 0.9603984710234383,
+    "monthToDateChangePct": 0.15643332029722234,
+    "sessionHigh": 26.4,
+    "sessionLow": 25.55,
+    "volumePercentile20": 0.5,
+    "absoluteReturnPercentile20": 0,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-11-30",
+        "close": 25.57,
+        "volume": 7988951
+      },
       {
         "date": "2026-11-27",
         "close": 26.34,
@@ -163,16 +168,11 @@
         "date": "2026-11-02",
         "close": 24.19,
         "volume": 5597840
-      },
-      {
-        "date": "2026-10-30",
-        "close": 24.23,
-        "volume": 9263288
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "November 30 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 1 session was still open and is excluded; market data do not show buyer identity.",
-    "observedAt": "2026-12-01T19:29:08Z"
+    "note": "December 1 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 2 session was still open and is excluded; market data do not show buyer identity.",
+    "observedAt": "2026-12-02T19:51:52Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -412,10 +412,10 @@
       "condition": "Below joint abnormal-activity gate",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "-2.92% on 1.16× average volume",
-      "interpretation": "November 30 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 1 session was still open and is excluded; market data do not show buyer identity.",
+      "headline": "0.16% on 0.96× average volume",
+      "interpretation": "December 1 regular-session close. The current and 20 reference rows use the same Stock Analysis historical table. The December 2 session was still open and is excluded; market data do not show buyer identity.",
       "sourceIds": [
-        "market-spglobal-2026-11-30-retrieved-2026-12-01"
+        "market-stockanalysis-2026-12-01-retrieved-2026-12-02"
       ]
     },
     {
@@ -492,7 +492,7 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "The observed November 30 market tape does not confirm a forced-buying mechanism. November 13 reported short interest remains below the structural gate."
+      "The observed December 1 market tape does not confirm a forced-buying mechanism. November 13 reported short interest remains below the structural gate."
     ],
     "unknown": [
       "Current options, representative borrow, and new SEC or issuer events could not be independently refreshed."
@@ -908,15 +908,15 @@
       "limitations": "Confirms the order and fees; does not establish new issuance, share count, repurchase, or an exercise tally."
     },
     {
-      "id": "market-spglobal-2026-11-30-retrieved-2026-12-01",
+      "id": "market-stockanalysis-2026-12-01-retrieved-2026-12-02",
       "name": "Stock Analysis GME historical regular-session prices and volume",
       "url": "https://stockanalysis.com/stocks/gme/history/",
       "tier": 3,
       "kind": "market",
-      "observedAt": "2026-12-01T19:29:08Z",
-      "effectiveAt": "2026-11-30T21:00:00Z",
+      "observedAt": "2026-12-02T19:51:52Z",
+      "effectiveAt": "2026-12-01T21:00:00Z",
       "freshness": "RECENT",
-      "limitations": "The completed November 30 and 20 prior rows come from one historical table. Other feeds use slightly different consolidated volumes. No inference of covering or dealer activity."
+      "limitations": "The completed December 1 and 20 prior rows come from one historical table. Other feeds use slightly different consolidated volumes. No inference of covering or dealer activity."
     }
   ]
 }

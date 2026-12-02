@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-01T19:29:08Z",
-  "lastSuccessfulSnapshotAt": "2026-12-01T19:29:08Z",
+  "lastAttemptAt": "2026-12-02T19:51:52Z",
+  "lastSuccessfulSnapshotAt": "2026-12-02T19:51:52Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Verified the completed November 30 market session; December 1 was still intraday. Cboe did not expose a verifiable dated options table. The November 13 short-interest report remains stale. Timestamped single-broker borrow did not establish representative stress. The latest independently located SEC filing was November 25; complete EDGAR and issuer release lists were not retrievable, so their prior observations are preserved.",
+  "summary": "Verified the completed December 1 market session; December 2 was still intraday. Cboe did not expose a verifiable dated options table. The November 13 short-interest report remains stale. Timestamped single-broker borrow did not establish representative stress. The latest independently located SEC filing was November 25; complete EDGAR and issuer release lists were not retrievable, so their prior observations are preserved.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-01T19:29:08Z"
+      "lastSuccessAt": "2026-12-02T19:51:52Z"
     },
     {
       "key": "options",
