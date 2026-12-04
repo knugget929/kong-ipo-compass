@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-03T19:11:52Z",
-  "lastSuccessfulSnapshotAt": "2026-12-03T19:11:52Z",
+  "lastAttemptAt": "2026-12-04T19:23:42Z",
+  "lastSuccessfulSnapshotAt": "2026-12-04T19:23:42Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Verified December 2 regular-session close and 20 completed comparison sessions via Stock Analysis, cross-checked the close with Yahoo Finance. December 3 was intraday. Cboe did not expose a dated options table, the November 13 short-interest report remains stale, and representative borrow remains unavailable. SEC and company endpoints did not expose complete filing or release lists; affected evidence and prior provider success times are preserved.",
+  "summary": "Verified December 3 regular-session close and twenty prior sessions with Stock Analysis; Fidelity agreed on close and volume. December 4 remained intraday. Cboe lacked a dated chain, SEC and issuer views were incomplete, short interest remains stale and representative borrow remains unavailable. Failed-provider evidence and its success timestamps are unchanged.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-03T19:11:52Z"
+      "lastSuccessAt": "2026-12-04T19:23:42Z"
     },
     {
       "key": "options",
