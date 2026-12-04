@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 19,
+  "revision": 20,
   "symbol": "GME",
-  "observedAt": "2026-12-03T19:11:52Z",
-  "snapshotDate": "2026-12-03",
+  "observedAt": "2026-12-04T19:23:42Z",
+  "snapshotDate": "2026-12-04",
   "state": {
     "key": "DORMANT",
     "level": 0,
@@ -19,10 +19,10 @@
     },
     "previous": "DORMANT",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "December 2 closed at $25.69 on 2.95 million shares, below the abnormal-volume gate. The last verified short-interest report remains stale, options and representative borrow were not refreshed, and the observed tape does not identify covering."
+    "summary": "December 3 closed at $25.43 on 5.38 million shares, below the joint abnormal-activity gate. Stale short interest and unavailable representative borrow do not establish covering."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The completed session does not establish forced buying. The last verified short-interest reading is delayed and outside the freshness gate. Current options, representative borrow, and complete SEC and issuer evidence could not be refreshed.",
+  "interpretation": "The latest tape does not support a squeeze-mechanism reclassification. Short interest remains stale; representative borrow and options feedback were not verified. Remaining convertible and authorized supply still oppose a constrained-supply thesis.",
   "engineInputs": {
     "attention": {
       "abnormal": false
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.69,
-    "dayChangePct": 0.31237797735259587,
-    "dayVolume": 2948126,
-    "referenceAverageVolume": 6869906.85,
-    "relativeVolume": 0.42913624076285695,
-    "monthToDateChangePct": 0.46929996089166703,
-    "sessionHigh": 25.85,
-    "sessionLow": 25.49,
-    "volumePercentile20": 0,
-    "absoluteReturnPercentile20": 0.10526315789473684,
+    "last": 25.43,
+    "dayChangePct": -1.0120669521214487,
+    "dayVolume": 5379558,
+    "referenceAverageVolume": 6775232,
+    "relativeVolume": 0.7940035116140672,
+    "monthToDateChangePct": -0.5475166210402893,
+    "sessionHigh": 25.5,
+    "sessionLow": 24.93,
+    "volumePercentile20": 0.35,
+    "absoluteReturnPercentile20": 0.5263157894736842,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-02",
+        "close": 25.69,
+        "volume": 2948126
+      },
       {
         "date": "2026-12-01",
         "close": 25.61,
@@ -163,16 +168,11 @@
         "date": "2026-11-04",
         "close": 25.14,
         "volume": 6804893
-      },
-      {
-        "date": "2026-11-03",
-        "close": 24.27,
-        "volume": 4841623
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 2 completed regular session and 20 prior full sessions from Stock Analysis (S&P Global Market Intelligence). December 3 was still intraday and excluded. Other vendors can show slightly different volumes; price and volume do not establish the identity of buyers.",
-    "observedAt": "2026-12-03T19:11:52Z"
+    "note": "December 3 completed regular session and 20 prior sessions from Stock Analysis (S&P Global Market Intelligence); Fidelity corroborated $25.43 and 5,379,558 shares. December 4 remained intraday. Tape data do not identify covering.",
+    "observedAt": "2026-12-04T19:23:42Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -412,10 +412,10 @@
       "condition": "Below joint abnormal-activity gate",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "0.31% on 0.43× average volume",
-      "interpretation": "December 2 completed regular session and 20 prior full sessions from Stock Analysis (S&P Global Market Intelligence). December 3 was still intraday and excluded. Other vendors can show slightly different volumes; price and volume do not establish the identity of buyers.",
+      "headline": "−1.01% on 0.79× average volume",
+      "interpretation": "December 3 completed regular session and 20 prior sessions from Stock Analysis (S&P Global Market Intelligence); Fidelity corroborated $25.43 and 5,379,558 shares. December 4 remained intraday. Tape data do not identify covering.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-02-retrieved-2026-12-03"
+        "market-stockanalysis-2026-12-03-retrieved-2026-12-04"
       ]
     },
     {
@@ -492,10 +492,10 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "December 2 market evidence did not meet the joint abnormal-activity gate. The November 13 reported short position remains below the structural gate."
+      "December 3 did not cross the joint market gate. November 13 positioning remains stale and below the structural threshold."
     ],
     "unknown": [
-      "No representative borrow observation or dated primary options table was verified. EDGAR and issuer pages did not expose complete new filing or release lists."
+      "Issuer and EDGAR views did not expose complete document lists. Cboe did not expose a dated comparison-ready options chain. An isolated borrow indication is not representative."
     ]
   },
   "theses": [
@@ -928,6 +928,17 @@
       "effectiveAt": "2026-12-02T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Completed December 2 close and twenty comparison sessions from one vendor. Nasdaq did not expose dated rows in the accessible response. No inference of covering or dealer behavior."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-03-retrieved-2026-12-04",
+      "name": "Stock Analysis GME completed regular-session history (S&P Global Market Intelligence)",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "observedAt": "2026-12-04T19:23:42Z",
+      "effectiveAt": "2026-12-03T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Window uses one consistent vendor. Fidelity agrees on close and volume; a small discrepancy in Yahoo volume does not affect the gate. No positioning inference."
     }
   ]
 }
