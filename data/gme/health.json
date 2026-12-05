@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-04T19:23:42Z",
-  "lastSuccessfulSnapshotAt": "2026-12-04T19:23:42Z",
+  "lastAttemptAt": "2026-12-05T19:29:06Z",
+  "lastSuccessfulSnapshotAt": "2026-12-05T19:29:06Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Verified December 3 regular-session close and twenty prior sessions with Stock Analysis; Fidelity agreed on close and volume. December 4 remained intraday. Cboe lacked a dated chain, SEC and issuer views were incomplete, short interest remains stale and representative borrow remains unavailable. Failed-provider evidence and its success timestamps are unchanged.",
+  "summary": "Verified December 4 close and 20 completed comparison sessions, the company's December 8 earnings schedule, and the targeted December 4 SEC filing. A full EDGAR submissions feed was not available. Options and representative borrow were not verified; the last short-interest position remains stale. Failed-provider observations and success timestamps are unchanged.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-04T19:23:42Z"
+      "lastSuccessAt": "2026-12-05T19:29:06Z"
     },
     {
       "key": "options",
@@ -18,13 +18,13 @@
     },
     {
       "key": "sec",
-      "status": "FAILED",
-      "lastSuccessAt": "2026-11-11T19:56:00Z"
+      "status": "OK",
+      "lastSuccessAt": "2026-12-05T19:29:06Z"
     },
     {
       "key": "company",
-      "status": "FAILED",
-      "lastSuccessAt": "2026-11-11T19:56:00Z"
+      "status": "OK",
+      "lastSuccessAt": "2026-12-05T19:29:06Z"
     },
     {
       "key": "short_interest",
