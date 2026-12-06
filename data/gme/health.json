@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-05T19:29:06Z",
-  "lastSuccessfulSnapshotAt": "2026-12-05T19:29:06Z",
+  "lastAttemptAt": "2026-12-06T19:17:24Z",
+  "lastSuccessfulSnapshotAt": "2026-12-06T19:17:24Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Verified December 4 close and 20 completed comparison sessions, the company's December 8 earnings schedule, and the targeted December 4 SEC filing. A full EDGAR submissions feed was not available. Options and representative borrow were not verified; the last short-interest position remains stale. Failed-provider observations and success timestamps are unchanged.",
+  "summary": "Reverified December 4 completed-market data and the twenty-session comparison window, the issuer earnings calendar and the targeted SEC filing. No new Sunday market session. The full EDGAR feed and a dated comparison-ready Cboe chain were not independently verified. November 13 is the latest delayed short-interest report seen; a single-desk borrow quote does not establish representative borrow or utilization. Prior provider evidence and failed-channel success times are preserved.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-05T19:29:06Z"
+      "lastSuccessAt": "2026-12-06T19:17:24Z"
     },
     {
       "key": "options",
@@ -19,12 +19,12 @@
     {
       "key": "sec",
       "status": "OK",
-      "lastSuccessAt": "2026-12-05T19:29:06Z"
+      "lastSuccessAt": "2026-12-06T19:17:24Z"
     },
     {
       "key": "company",
       "status": "OK",
-      "lastSuccessAt": "2026-12-05T19:29:06Z"
+      "lastSuccessAt": "2026-12-06T19:17:24Z"
     },
     {
       "key": "short_interest",

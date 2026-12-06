@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:29:06Z",
+  "updatedAt": "2026-12-06T19:17:24Z",
   "entries": [
+    {
+      "date": "2026-12-06",
+      "state": "DORMANT",
+      "previousState": "DORMANT",
+      "transitionKind": "ROUTINE_UPDATE",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "December 6 recheck of December 4 session and issuer calendar",
+      "snapshot": "2026-12-06.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-05",
       "state": "DORMANT",
