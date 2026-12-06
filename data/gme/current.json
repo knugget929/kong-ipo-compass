@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 21,
+  "revision": 22,
   "symbol": "GME",
-  "observedAt": "2026-12-05T19:29:06Z",
-  "snapshotDate": "2026-12-05",
+  "observedAt": "2026-12-06T19:17:24Z",
+  "snapshotDate": "2026-12-06",
   "state": {
     "key": "DORMANT",
     "level": 0,
@@ -19,10 +19,10 @@
     },
     "previous": "DORMANT",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "GME closed December 4 at $25.20 on 5.56 million shares, below the joint abnormal-activity gate. A dated company earnings schedule and a reiteration of the existing eBay proposal do not establish new positioning or covering."
+    "summary": "December 4 regular-session data were verified again: $25.20, 0.83 times 20-session average volume. Sunday added no new completed session. No new direct covering or hedging evidence was verified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "No measured change in the squeeze mechanism. Scheduled December 8 earnings can add evidence but are not yet known. Short positions remain stale, options and representative borrow remain unverified, and convertible and authorized-share capacity remain relevant opposing supply.",
+  "interpretation": "The last regular-session close and the announced earnings date were rechecked. The old short-position observation remains stale. Options and representative borrow are incomplete; price, options volume, and single-desk indications cannot establish covering or dealer positioning. Convertible and authorized-share capacity remain opposing supply considerations.",
   "engineInputs": {
     "attention": {
       "abnormal": false
@@ -172,7 +172,7 @@
     ],
     "severeDislocationEvidence": null,
     "note": "December 4 regular-session data and the 20 preceding completed sessions are from Stock Analysis (S&P Global Market Intelligence). Yahoo independently matched the close and range, but reported a slightly different volume; the entire calculation uses one vendor. Tape data do not identify covering.",
-    "observedAt": "2026-12-05T19:29:06Z"
+    "observedAt": "2026-12-06T19:17:24Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -413,9 +413,9 @@
       "direction": "UNCHANGED",
       "status": "OBSERVED",
       "headline": "−0.90% on 0.83× average volume",
-      "interpretation": "December 4 regular-session data and the 20 preceding completed sessions are from Stock Analysis (S&P Global Market Intelligence). Yahoo independently matched the close and range, but reported a slightly different volume; the entire calculation uses one vendor. Tape data do not identify covering.",
+      "interpretation": "Verified the December 4 close and the same twenty-session window again on December 6. No new Sunday regular session; trade prints do not establish covering.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-04-retrieved-2026-12-05"
+        "market-stockanalysis-2026-12-04-retrieved-2026-12-06"
       ]
     },
     {
@@ -492,11 +492,11 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "Completed December 4 tape remained below the joint abnormal-activity gate.",
-      "The December 4 Rule 425 reiterated the already-disclosed eBay stake and nonbinding proposal; the December 8 earnings announcement did not disclose results."
+      "Rechecked December 4 close and comparison window; the joint abnormal-activity gate remains unconfirmed.",
+      "The existing SEC communication does not establish an executed eBay transaction. GameStop still schedules earnings for December 8."
     ],
     "unknown": [
-      "Cboe did not expose a verifiable dated comparison-ready options chain. Representative current borrow and updated short-interest positions were not verified."
+      "Dated, comparison-ready options data and representative borrow data were not verified. The latest checked short-interest position dates to November 13 and is not current."
     ]
   },
   "theses": [
@@ -915,17 +915,6 @@
       "limitations": "Confirms the order and fees; does not establish new issuance, share count, repurchase, or an exercise tally."
     },
     {
-      "id": "market-stockanalysis-2026-12-01-retrieved-2026-12-02",
-      "name": "Stock Analysis GME historical regular-session prices and volume",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-02T19:51:52Z",
-      "effectiveAt": "2026-12-01T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "The completed December 1 and 20 prior rows come from one historical table. Other feeds use slightly different consolidated volumes. No inference of covering or dealer activity."
-    },
-    {
       "id": "market-stockanalysis-2026-12-02-retrieved-2026-12-03",
       "name": "Stock Analysis GME historical regular-session prices and volume (S&P Global Market Intelligence)",
       "url": "https://stockanalysis.com/stocks/gme/history/",
@@ -990,6 +979,39 @@
       "effectiveAt": "2026-12-05T00:00:00Z",
       "freshness": "RECENT",
       "limitations": "Calendar date is not a position observation."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-04-retrieved-2026-12-06",
+      "name": "Stock Analysis completed regular-session GME history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "observedAt": "2026-12-06T19:17:24Z",
+      "effectiveAt": "2026-12-04T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Verified December 4 and the same twenty preceding completed regular sessions. No new session had completed on Sunday. A consolidated comparison feed agrees on the close but differs slightly on volume; the window uses one vendor."
+    },
+    {
+      "id": "company-gme-q3-date-retrieved-2026-12-06",
+      "name": "GameStop investor relations December 8 earnings schedule",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx",
+      "tier": 1,
+      "kind": "company",
+      "observedAt": "2026-12-06T19:17:24Z",
+      "effectiveAt": "2026-12-04T00:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Announcement schedules release; no earnings results or covering data."
+    },
+    {
+      "id": "sec-gme-rule425-retrieved-2026-12-06",
+      "name": "SEC GameStop December 4 Rule 425",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526003311/form42513177019_12042026.htm",
+      "tier": 1,
+      "kind": "sec",
+      "observedAt": "2026-12-06T19:17:24Z",
+      "effectiveAt": "2026-12-04T21:01:22Z",
+      "freshness": "RECENT",
+      "limitations": "Rechecked the targeted filing; the existing proposal is nonbinding. Full EDGAR feed was not verifiable."
     }
   ]
 }
