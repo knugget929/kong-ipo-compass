@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 23,
+  "revision": 24,
   "symbol": "GME",
-  "observedAt": "2026-12-07T19:49:42Z",
-  "snapshotDate": "2026-12-07",
+  "observedAt": "2026-12-08T19:10:28Z",
+  "snapshotDate": "2026-12-08",
   "state": {
     "key": "DORMANT",
     "level": 0,
@@ -19,7 +19,7 @@
     },
     "previous": "DORMANT",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "December 4 remained the latest completed U.S. regular session. Updated vendor volume remains near 0.83 times its twenty-session mean. No direct covering or dealer-hedging evidence was verified."
+    "summary": "December 7 closed at USD 25.70 on 1.02 times average volume. The joint abnormal-activity gate remained off; no direct covering or dealer hedging was verified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
   "interpretation": "The last regular-session close and the announced earnings date were rechecked. The old short-position observation remains stale. Options and representative borrow are incomplete; price, options volume, and single-desk indications cannot establish covering or dealer positioning. Convertible and authorized-share capacity remain opposing supply considerations.",
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.2,
-    "dayChangePct": -0.9044435705859222,
-    "dayVolume": 5575763,
-    "referenceAverageVolume": 6703965.25,
-    "relativeVolume": 0.8317112025603056,
-    "monthToDateChangePct": -1.4470082127493233,
-    "sessionHigh": 25.74,
-    "sessionLow": 24.75,
-    "volumePercentile20": 0.45,
-    "absoluteReturnPercentile20": 0.3684210526315789,
+    "last": 25.7,
+    "dayChangePct": 1.984126984126977,
+    "dayVolume": 6748809,
+    "referenceAverageVolume": 6624302.25,
+    "relativeVolume": 1.018795451249224,
+    "monthToDateChangePct": 0.5084082909659671,
+    "sessionHigh": 25.9,
+    "sessionLow": 25.1,
+    "volumePercentile20": 0.65,
+    "absoluteReturnPercentile20": 0.7894736842105263,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-04",
+        "close": 25.2,
+        "volume": 5575763
+      },
       {
         "date": "2026-12-03",
         "close": 25.43,
@@ -163,16 +168,11 @@
         "date": "2026-11-06",
         "close": 25.12,
         "volume": 5563553
-      },
-      {
-        "date": "2026-11-05",
-        "close": 24.17,
-        "volume": 7169023
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 4 is the latest completed U.S. regular session at this observation. Stock Analysis now reports 5,575,763 shares for that session, versus 5,557,798 in the prior retrieval; the close is unchanged. The twenty preceding sessions were rechecked in the same table. The December 7 in-progress row is excluded and trade prints do not establish covering.",
-    "observedAt": "2026-12-07T19:49:42Z"
+    "note": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering.",
+    "observedAt": "2026-12-08T19:10:28Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -412,10 +412,10 @@
       "condition": "Below joint abnormal-activity gate",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "−0.90% on 0.83× average volume",
-      "interpretation": "December 4 is the latest completed U.S. regular session at this observation. Stock Analysis now reports 5,575,763 shares for that session, versus 5,557,798 in the prior retrieval; the close is unchanged. The twenty preceding sessions were rechecked in the same table. The December 7 in-progress row is excluded and trade prints do not establish covering.",
+      "headline": "+1.98% on 1.02× average volume",
+      "interpretation": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-04-retrieved-2026-12-07"
+        "market-stockanalysis-2026-12-07-retrieved-2026-12-08"
       ]
     },
     {
@@ -492,11 +492,11 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "December 4 close and the joint abnormal-activity gate were unchanged after rechecking the corrected volume and comparison window.",
-      "The targeted Rule 425 filing does not establish an executed eBay deal. GameStop still schedules earnings for December 8."
+      "December 7 completed session did not cross the joint abnormal-activity gate.",
+      "The latest targeted eBay filing did not establish a completed transaction; the scheduled December 8 results were not independently verified at this check."
     ],
     "unknown": [
-      "Cboe did not provide a dated comparison-ready options chain, representative borrow was unavailable, the full EDGAR submissions feed was not independently verified, and the newest verified short-interest position is dated November 13."
+      "Comparison-ready options data and representative borrow data were not verified; last verified delayed short-interest position remains November 13. Full EDGAR feed not independently verified."
     ]
   },
   "theses": [
@@ -915,17 +915,6 @@
       "limitations": "Confirms the order and fees; does not establish new issuance, share count, repurchase, or an exercise tally."
     },
     {
-      "id": "market-stockanalysis-2026-12-03-retrieved-2026-12-04",
-      "name": "Stock Analysis GME completed regular-session history (S&P Global Market Intelligence)",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-04T19:23:42Z",
-      "effectiveAt": "2026-12-03T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "Window uses one consistent vendor. Fidelity agrees on close and volume; a small discrepancy in Yahoo volume does not affect the gate. No positioning inference."
-    },
-    {
       "id": "market-stockanalysis-2026-12-04-retrieved-2026-12-05",
       "name": "Stock Analysis GME completed regular-session history",
       "url": "https://stockanalysis.com/stocks/gme/history/",
@@ -1034,6 +1023,39 @@
       "effectiveAt": "2026-12-04T21:01:22Z",
       "freshness": "RECENT",
       "limitations": "Targeted filing is available; it does not establish a completed eBay deal. The complete issuer feed could not be independently verified."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-07-retrieved-2026-12-08",
+      "name": "Stock Analysis GME completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "effectiveAt": "2026-12-07T21:00:00Z",
+      "observedAt": "2026-12-08T19:10:28Z",
+      "freshness": "RECENT",
+      "limitations": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering."
+    },
+    {
+      "id": "company-gme-q3-date-retrieved-2026-12-08",
+      "name": "GameStop investor relations Q3 release date",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx",
+      "tier": 1,
+      "kind": "company",
+      "effectiveAt": "2026-12-04T00:00:00Z",
+      "observedAt": "2026-12-08T19:10:28Z",
+      "freshness": "RECENT",
+      "limitations": "The issuer calendar gives the scheduled date; reporting results were not verified at this check."
+    },
+    {
+      "id": "sec-gme-rule425-retrieved-2026-12-08",
+      "name": "SEC GameStop December 4 Rule 425",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526003311/form42513177019_12042026.htm",
+      "tier": 1,
+      "kind": "sec",
+      "effectiveAt": "2026-12-04T21:01:22Z",
+      "observedAt": "2026-12-08T19:10:28Z",
+      "freshness": "RECENT",
+      "limitations": "Targeted filing was reverified. It does not establish a completed eBay deal. The issuer-wide submissions feed was not independently accessible."
     }
   ]
 }
