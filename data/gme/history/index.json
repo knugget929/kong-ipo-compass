@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:49:42Z",
+  "updatedAt": "2026-12-08T19:10:28Z",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "state": "DORMANT",
+      "previousState": "DORMANT",
+      "transitionKind": "ROUTINE_UPDATE",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "December 8 check of the December 7 completed session",
+      "snapshot": "2026-12-08.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-07",
       "state": "DORMANT",
