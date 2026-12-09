@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T19:10:28Z",
+  "updatedAt": "2026-12-09T20:00:46Z",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "state": "ATTENTION",
+      "previousState": "DORMANT",
+      "transitionKind": "STATE_TRANSITION",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
+      "snapshot": "2026-12-09.json",
+      "importantEventIds": [
+        "2026-12-08-q3-results-and-warrant-reconciliation"
+      ]
+    },
     {
       "date": "2026-12-08",
       "state": "DORMANT",

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-q3-results-and-warrant-reconciliation",
+  "occurredAt": "2026-12-08T21:52:57Z",
+  "type": "STATE_TRANSITION",
+  "category": "EARNINGS",
+  "title": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
+  "mechanism": "A primary-source operating catalyst strengthens the fundamental explanation; confirmed warrant exercise count clarifies dilution without demonstrating short covering.",
+  "stateBefore": "DORMANT",
+  "stateAfter": "ATTENTION",
+  "stateEffect": "Fresh catalyst enters the Attention gate; no pressure or squeeze confirmation.",
+  "observations": [
+    "Operating income rose to USD 163.7M from USD 41.3M despite net sales falling 9.1% to USD 746.0M. The 10-Q reports 46,996 lifetime warrant exercises and 504,885,143 shares outstanding on December 3.",
+    "The 10-Q reports 504,885,143 shares outstanding at December 3 and final transfer-agent reconciliation of 46,996 lifetime warrant exercises. Unexercised warrants expired. USD 2.8B of convertible-note principal remained at October 31; authorized capacity remains 2.5B shares. Capacity is not actual future issuance."
+  ],
+  "sourceIds": [
+    "gme-q3-results-2026-12-08",
+    "gme-10q-2026-12-08"
+  ]
+}

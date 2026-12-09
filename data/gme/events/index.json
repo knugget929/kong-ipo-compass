@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-11T19:56:00Z",
+  "updatedAt": "2026-12-09T20:00:46Z",
   "items": [
+    {
+      "id": "2026-12-08-q3-results-and-warrant-reconciliation",
+      "occurredAt": "2026-12-08T21:52:57Z",
+      "type": "STATE_TRANSITION",
+      "category": "EARNINGS",
+      "title": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
+      "path": "items/2026-12-08-q3-results-and-warrant-reconciliation.json"
+    },
     {
       "id": "2026-11-10-short-interest-decrease",
       "occurredAt": "2026-11-10T20:00:00Z",
