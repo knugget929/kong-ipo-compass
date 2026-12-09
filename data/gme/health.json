@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-08T19:10:28Z",
-  "lastSuccessfulSnapshotAt": "2026-12-08T19:10:28Z",
-  "runKind": "ROUTINE_UPDATE",
+  "lastAttemptAt": "2026-12-09T20:00:46Z",
+  "lastSuccessfulSnapshotAt": "2026-12-09T20:00:46Z",
+  "runKind": "STATE_TRANSITION",
   "status": "DEGRADED",
-  "summary": "Verified December 7 completed regular-session data and twenty reference sessions. The December 8 intraday row was excluded. Rechecked the GameStop earnings notice and a targeted SEC filing, not a full EDGAR feed. Comparable options and representative borrow stayed unavailable; November 13 is the latest verified short-interest position. Failed-channel values and last successes were preserved.",
+  "summary": "Verified the December 8 completed session, issuer Q3 results, and targeted 10-Q. Retained the latest verified November 13 delayed short-interest observation; Nasdaq did not expose a newer confirmed row. Historical comparison-ready Cboe options and representative borrow remained unavailable. December 9 was still intraday.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-08T19:10:28Z"
+      "lastSuccessAt": "2026-12-09T20:00:46Z"
     },
     {
       "key": "options",
@@ -19,12 +19,12 @@
     {
       "key": "sec",
       "status": "OK",
-      "lastSuccessAt": "2026-12-08T19:10:28Z"
+      "lastSuccessAt": "2026-12-09T20:00:46Z"
     },
     {
       "key": "company",
       "status": "OK",
-      "lastSuccessAt": "2026-12-08T19:10:28Z"
+      "lastSuccessAt": "2026-12-09T20:00:46Z"
     },
     {
       "key": "short_interest",

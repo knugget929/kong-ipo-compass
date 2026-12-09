@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": 24,
+  "revision": 25,
   "symbol": "GME",
-  "observedAt": "2026-12-08T19:10:28Z",
-  "snapshotDate": "2026-12-08",
+  "observedAt": "2026-12-09T20:00:46Z",
+  "snapshotDate": "2026-12-09",
   "state": {
-    "key": "DORMANT",
-    "level": 0,
-    "label": "Dormant",
+    "key": "ATTENTION",
+    "level": 1,
+    "label": "Attention",
     "gates": [
-      "no material demand anomaly",
-      "no independently confirmed positioning stress"
+      "an abnormal or thesis-relevant observation",
+      "insufficient independent confirmation for pressure"
     ],
     "confidence": {
       "key": "MEDIUM",
@@ -18,14 +18,14 @@
       "reason": "Coverage is broad, but at least one structural signal is delayed or stale."
     },
     "previous": "DORMANT",
-    "transitionKind": "ROUTINE_UPDATE",
-    "summary": "December 7 closed at USD 25.70 on 1.02 times average volume. The joint abnormal-activity gate remained off; no direct covering or dealer hedging was verified."
+    "transitionKind": "STATE_TRANSITION",
+    "summary": "A fresh issuer earnings catalyst raises attention; the completed market session did not meet the joint abnormal-activity gate. No direct covering or dealer hedging was verified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The last regular-session close and the announced earnings date were rechecked. The old short-position observation remains stale. Options and representative borrow are incomplete; price, options volume, and single-desk indications cannot establish covering or dealer positioning. Convertible and authorized-share capacity remain opposing supply considerations.",
+  "interpretation": "GameStop's earnings release supports a fundamental explanation for increased attention. Delayed short interest, unavailable borrow and non-comparable options data do not confirm a squeeze. The new 10-Q quantifies limited warrant exercises, but convertibles and authorized equity remain competing supply.",
   "engineInputs": {
     "attention": {
-      "abnormal": false
+      "abnormal": true
     },
     "short": {
       "positioningElevated": false,
@@ -48,7 +48,7 @@
       "severeDislocation": null
     },
     "catalyst": {
-      "materialDemandCatalyst": false
+      "materialDemandCatalyst": true
     },
     "supply": {
       "expanding": false
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.7,
-    "dayChangePct": 1.984126984126977,
-    "dayVolume": 6748809,
-    "referenceAverageVolume": 6624302.25,
-    "relativeVolume": 1.018795451249224,
-    "monthToDateChangePct": 0.5084082909659671,
-    "sessionHigh": 25.9,
-    "sessionLow": 25.1,
-    "volumePercentile20": 0.65,
-    "absoluteReturnPercentile20": 0.7894736842105263,
+    "last": 25.41,
+    "dayChangePct": -1.1284046692606964,
+    "dayVolume": 6046544,
+    "referenceAverageVolume": 6683565.05,
+    "relativeVolume": 0.9046884342062326,
+    "monthToDateChangePct": -0.6257332811888894,
+    "sessionHigh": 26.03,
+    "sessionLow": 25.3,
+    "volumePercentile20": 0.5,
+    "absoluteReturnPercentile20": 0.631578947368421,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-07",
+        "close": 25.7,
+        "volume": 6748809
+      },
       {
         "date": "2026-12-04",
         "close": 25.2,
@@ -163,16 +168,11 @@
         "date": "2026-11-09",
         "close": 25.59,
         "volume": 7843916
-      },
-      {
-        "date": "2026-11-06",
-        "close": 25.12,
-        "volume": 5563553
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering.",
-    "observedAt": "2026-12-08T19:10:28Z"
+    "note": "December 8 completed regular session: USD 25.41 on 6,046,544 shares in the Stock Analysis data. December 9 was still open when checked. Price and volume do not identify covering.",
+    "observedAt": "2026-12-09T20:00:46Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -311,9 +311,19 @@
   },
   "catalystPressure": {
     "status": "OBSERVED",
-    "condition": "AGED_PRIMARY_CATALYST",
-    "note": "Ryan Cohen's October 2 open-market purchase is material corporate-demand evidence, but by this October 6 observation it is outside the Watch's three-day current-catalyst gate.",
+    "condition": "RECENT_PRIMARY_CATALYST",
+    "note": "The December 8 Q3 results strengthen the operating-improvement explanation and are a fresh primary catalyst. They do not establish forced buying.",
     "items": [
+      {
+        "date": "2026-12-08",
+        "title": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
+        "detail": "Operating income rose to USD 163.7M from USD 41.3M despite net sales falling 9.1% to USD 746.0M. The 10-Q reports 46,996 lifetime warrant exercises and 504,885,143 shares outstanding on December 3.",
+        "eventId": "2026-12-08-q3-results-and-warrant-reconciliation",
+        "sourceIds": [
+          "gme-q3-results-2026-12-08",
+          "gme-10q-2026-12-08"
+        ]
+      },
       {
         "date": "2026-10-02",
         "title": "Ryan Cohen reported buying another 700,000 GME shares",
@@ -355,8 +365,8 @@
   "supplyPressure": {
     "status": "OBSERVED",
     "condition": "OPPOSING",
-    "sharesOutstanding": 504500990,
-    "sharesEffectiveAt": "2026-09-03T00:00:00Z",
+    "sharesOutstanding": 504885143,
+    "sharesEffectiveAt": "2026-12-03T00:00:00Z",
     "recentNoteExchangeShares": 55500000,
     "recentNoteExchangeDate": "2026-09-03T00:00:00Z",
     "warrantSharesPotential": 0,
@@ -367,7 +377,7 @@
     "atmSharesSoldLastSixMonths": 0,
     "repurchaseAuthorization": 2000000000,
     "repurchasesUsed": 0,
-    "note": "The $32 warrant exercise window closed at 5:00 p.m. New York time on October 30, so no unexercised warrants remain as prospective supply. The number exercised and resulting issuance are not yet disclosed, including guaranteed-delivery settlement due by November 2. Remaining convertible and authorized-share capacity continues to oppose a tightly constrained-supply thesis."
+    "note": "The 10-Q reports 504,885,143 shares outstanding at December 3 and final transfer-agent reconciliation of 46,996 lifetime warrant exercises. Unexercised warrants expired. USD 2.8B of convertible-note principal remained at October 31; authorized capacity remains 2.5B shares. Capacity is not actual future issuance."
   },
   "engines": [
     {
@@ -412,21 +422,23 @@
       "condition": "Below joint abnormal-activity gate",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "+1.98% on 1.02× average volume",
-      "interpretation": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering.",
+      "headline": "USD 25.41 close, down 1.13% in the December 8 session",
+      "interpretation": "December 8 completed regular session: USD 25.41 on 6,046,544 shares in the Stock Analysis data. December 9 was still open when checked. Price and volume do not identify covering.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-07-retrieved-2026-12-08"
+        "market-stockanalysis-2026-12-08-retrieved-2026-12-09"
       ]
     },
     {
       "key": "catalyst",
       "label": "Catalyst engine",
-      "condition": "Aged primary catalyst",
+      "condition": "Recent primary catalyst",
       "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "Ryan Cohen bought another 700,000 shares on October 2",
-      "interpretation": "The primary-source insider purchase strengthens the corporate-demand thesis, but it is outside the three-day current-catalyst gate at this observation and does not establish short covering.",
+      "headline": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
+      "interpretation": "The December 8 Q3 results strengthen the operating-improvement explanation and are a fresh primary catalyst. They do not establish forced buying.",
       "sourceIds": [
+        "gme-q3-results-2026-12-08",
+        "gme-10q-2026-12-08",
         "sec-cohen-13da-2026-10-02",
         "sec-cohen-form4-2026-09-29",
         "sec-cohen-13da-2026-09-21",
@@ -439,9 +451,10 @@
       "condition": "Opposing",
       "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "The $32 warrant exercise window closed; realized issuance remains undisclosed",
-      "interpretation": "Expiration removes up to 59.15M unexercised warrants as future contingent supply. Exercises submitted by the deadline and any resulting shares are not yet disclosed, while remaining convertible and authorized-share capacity still opposes a tightly constrained supply thesis.",
+      "headline": "Warrants expired; 46,996 lifetime exercises disclosed",
+      "interpretation": "The 10-Q reports 504,885,143 shares outstanding at December 3 and final transfer-agent reconciliation of 46,996 lifetime warrant exercises. Unexercised warrants expired. USD 2.8B of convertible-note principal remained at October 31; authorized capacity remains 2.5B shares. Capacity is not actual future issuance.",
       "sourceIds": [
+        "gme-10q-2026-12-08",
         "gme-10q-2026-09-09",
         "gme-note-exchange-2026-09-03",
         "gme-warrant-expiry-reminder-2026-10-19",
@@ -489,14 +502,15 @@
     }
   ],
   "whatChanged": {
-    "strengthening": [],
+    "strengthening": [
+      "Primary-source earnings strengthened the fundamental explanation: operating income rose while sales fell."
+    ],
     "weakening": [],
     "unchanged": [
-      "December 7 completed session did not cross the joint abnormal-activity gate.",
-      "The latest targeted eBay filing did not establish a completed transaction; the scheduled December 8 results were not independently verified at this check."
+      "December 8 completed market data were below the joint abnormal-activity gate. No proof of covering was found."
     ],
     "unknown": [
-      "Comparison-ready options data and representative borrow data were not verified; last verified delayed short-interest position remains November 13. Full EDGAR feed not independently verified."
+      "No comparison-ready options series, representative borrow, or new verified delayed short-interest report."
     ]
   },
   "theses": [
@@ -521,14 +535,16 @@
       "label": "Fundamental / corporate",
       "assessment": "BEST_CURRENT_FIT",
       "fit": "Strong",
-      "summary": "Historically reported insider purchases and corporate strategy are plausible competing explanations, but do not identify current buyers. The delayed November 13 report remains below the positioning threshold.",
+      "summary": "Stronger quarterly operating income supports an operating-improvement explanation. Lower sales and continuing convertible supply are counterweights.",
       "supports": [
+        "USD 163.7M operating income vs USD 41.3M a year earlier.",
         "Ryan Cohen bought another 700,000 shares on October 2",
         "Fresh primary-source insider purchase",
         "Raised adjusted EBITDA outlook",
         "Large cash, securities, and eBay position"
       ],
       "contradictions": [
+        "Net sales fell 9.1% year on year.",
         "Revenue remains lower year over year",
         "Options activity may be amplifying the move"
       ]
@@ -573,16 +589,6 @@
     "Options activity normalizes and no feedback-demand evidence emerges."
   ],
   "upcomingCatalysts": [
-    {
-      "date": "2026-12-08",
-      "kind": "EARNINGS",
-      "title": "Third-quarter fiscal 2026 results scheduled",
-      "whyItMatters": "GameStop's scheduled release can update cash, operating results and capital-structure facts. The scheduling notice does not contain results.",
-      "certainty": "OFFICIAL_ANNOUNCEMENT",
-      "sourceIds": [
-        "company-gme-q3-date-2026-12-04"
-      ]
-    },
     {
       "date": "2026-12-09",
       "kind": "SHORT_INTEREST",
@@ -915,17 +921,6 @@
       "limitations": "Confirms the order and fees; does not establish new issuance, share count, repurchase, or an exercise tally."
     },
     {
-      "id": "market-stockanalysis-2026-12-04-retrieved-2026-12-05",
-      "name": "Stock Analysis GME completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-05T19:29:06Z",
-      "effectiveAt": "2026-12-04T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "December 4 regular-session data and the 20 preceding completed sessions are from Stock Analysis (S&P Global Market Intelligence). Yahoo independently matched the close and range, but reported a slightly different volume; the entire calculation uses one vendor. Tape data do not identify covering."
-    },
-    {
       "id": "company-gme-q3-date-2026-12-04",
       "name": "GameStop announces December 8 Q3 results date",
       "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx",
@@ -959,17 +954,6 @@
       "limitations": "Calendar date is not a position observation."
     },
     {
-      "id": "market-stockanalysis-2026-12-04-retrieved-2026-12-06",
-      "name": "Stock Analysis completed regular-session GME history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-06T19:17:24Z",
-      "effectiveAt": "2026-12-04T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "Verified December 4 and the same twenty preceding completed regular sessions. No new session had completed on Sunday. A consolidated comparison feed agrees on the close but differs slightly on volume; the window uses one vendor."
-    },
-    {
       "id": "company-gme-q3-date-retrieved-2026-12-06",
       "name": "GameStop investor relations December 8 earnings schedule",
       "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx",
@@ -990,17 +974,6 @@
       "effectiveAt": "2026-12-04T21:01:22Z",
       "freshness": "RECENT",
       "limitations": "Rechecked the targeted filing; the existing proposal is nonbinding. Full EDGAR feed was not verifiable."
-    },
-    {
-      "id": "market-stockanalysis-2026-12-04-retrieved-2026-12-07",
-      "name": "Stock Analysis completed regular-session GME history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-07T19:49:42Z",
-      "effectiveAt": "2026-12-04T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "December 4 is the latest completed U.S. regular session at this observation. Stock Analysis now reports 5,575,763 shares for that session, versus 5,557,798 in the prior retrieval; the close is unchanged. The twenty preceding sessions were rechecked in the same table. The December 7 in-progress row is excluded and trade prints do not establish covering."
     },
     {
       "id": "company-gme-q3-date-retrieved-2026-12-07",
@@ -1025,17 +998,6 @@
       "limitations": "Targeted filing is available; it does not establish a completed eBay deal. The complete issuer feed could not be independently verified."
     },
     {
-      "id": "market-stockanalysis-2026-12-07-retrieved-2026-12-08",
-      "name": "Stock Analysis GME completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "effectiveAt": "2026-12-07T21:00:00Z",
-      "observedAt": "2026-12-08T19:10:28Z",
-      "freshness": "RECENT",
-      "limitations": "The December 7 completed regular-session observation and its twenty preceding sessions use the same Stock Analysis history table. December 8 intraday data and overnight prints are not treated as a completed regular session. Price and volume do not identify short covering."
-    },
-    {
       "id": "company-gme-q3-date-retrieved-2026-12-08",
       "name": "GameStop investor relations Q3 release date",
       "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Announces-Release-Date-for-Third-Quarter-Fiscal-2026-Results/default.aspx",
@@ -1056,6 +1018,39 @@
       "observedAt": "2026-12-08T19:10:28Z",
       "freshness": "RECENT",
       "limitations": "Targeted filing was reverified. It does not establish a completed eBay deal. The issuer-wide submissions feed was not independently accessible."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-08-retrieved-2026-12-09",
+      "name": "Stock Analysis GME completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "effectiveAt": "2026-12-08T21:00:00Z",
+      "observedAt": "2026-12-09T20:00:46Z",
+      "freshness": "RECENT",
+      "limitations": "December 8 completed session. December 9 intraday data excluded. Use this single provider's consolidated session volumes; volume can differ from other providers."
+    },
+    {
+      "id": "gme-q3-results-2026-12-08",
+      "name": "GameStop third-quarter results",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "tier": 1,
+      "kind": "company",
+      "effectiveAt": "2026-12-08T21:52:57Z",
+      "observedAt": "2026-12-09T20:00:46Z",
+      "freshness": "RECENT",
+      "limitations": "Issuer results, corresponding to the December 8 8-K acceptance; business and earnings evidence, not direct covering evidence."
+    },
+    {
+      "id": "gme-10q-2026-12-08",
+      "name": "GameStop Q3 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
+      "tier": 1,
+      "kind": "capital_structure",
+      "effectiveAt": "2026-12-08T21:54:24Z",
+      "observedAt": "2026-12-09T20:00:46Z",
+      "freshness": "RECENT",
+      "limitations": "Targeted 10-Q, not an issuer-wide feed. Outstanding count is dated December 3; note principal as of October 31; transfer-agent reconciliation reported separately."
     }
   ]
 }
