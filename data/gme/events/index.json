@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:00:46Z",
+  "updatedAt": "2026-12-10T19:11:11Z",
   "items": [
+    {
+      "id": "2026-12-09-short-interest-rise-november-30",
+      "occurredAt": "2026-12-09T20:00:00Z",
+      "type": "MATERIAL_THESIS_EVENT",
+      "category": "SHORT_INTEREST",
+      "title": "November 30 short interest rises 6% but remains below the structural threshold",
+      "path": "items/2026-12-09-short-interest-rise-november-30.json"
+    },
     {
       "id": "2026-12-08-q3-results-and-warrant-reconciliation",
       "occurredAt": "2026-12-08T21:52:57Z",

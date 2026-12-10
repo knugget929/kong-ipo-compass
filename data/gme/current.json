@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 25,
+  "revision": 26,
   "symbol": "GME",
-  "observedAt": "2026-12-09T20:00:46Z",
-  "snapshotDate": "2026-12-09",
+  "observedAt": "2026-12-10T19:11:11Z",
+  "snapshotDate": "2026-12-10",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -15,23 +15,23 @@
     "confidence": {
       "key": "MEDIUM",
       "label": "Medium",
-      "reason": "Coverage is broad, but at least one structural signal is delayed or stale."
+      "reason": "One important mechanism remains unavailable."
     },
-    "previous": "DORMANT",
-    "transitionKind": "STATE_TRANSITION",
-    "summary": "A fresh issuer earnings catalyst raises attention; the completed market session did not meet the joint abnormal-activity gate. No direct covering or dealer hedging was verified."
+    "previous": "ATTENTION",
+    "transitionKind": "MATERIAL_THESIS_EVENT",
+    "summary": "The delayed report crosses the Watch's rising-short threshold, but exposure remains below the elevated-positioning threshold. The fresh operating catalyst supports attention; current borrow, dealer feedback and covering remain unverified."
   },
-  "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "GameStop's earnings release supports a fundamental explanation for increased attention. Delayed short interest, unavailable borrow and non-comparable options data do not confirm a squeeze. The new 10-Q quantifies limited warrant exercises, but convertibles and authorized equity remain competing supply.",
+  "thesisDirection": "STRENGTHENED",
+  "interpretation": "Short positioning strengthened on a delayed settlement report but does not establish live positioning or forced buying. Quarterly earnings and ordinary repricing remain competing explanations. Convertible and authorized-share capacity remain opposing supply.",
   "engineInputs": {
     "attention": {
       "abnormal": true
     },
     "short": {
       "positioningElevated": false,
-      "positioningRising": false,
+      "positioningRising": true,
       "directCoveringEvidence": false,
-      "fresh": false
+      "fresh": true
     },
     "borrow": {
       "stressed": null,
@@ -43,7 +43,7 @@
       "feedbackDemandObserved": null
     },
     "market": {
-      "abnormalVolume": false,
+      "abnormalVolume": true,
       "priceAcceleration": false,
       "severeDislocation": null
     },
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.41,
-    "dayChangePct": -1.1284046692606964,
-    "dayVolume": 6046544,
-    "referenceAverageVolume": 6683565.05,
-    "relativeVolume": 0.9046884342062326,
-    "monthToDateChangePct": -0.6257332811888894,
-    "sessionHigh": 26.03,
-    "sessionLow": 25.3,
-    "volumePercentile20": 0.5,
-    "absoluteReturnPercentile20": 0.631578947368421,
+    "last": 25.33,
+    "dayChangePct": -0.31483667847305163,
+    "dayVolume": 10633833,
+    "referenceAverageVolume": 6593696.45,
+    "relativeVolume": 1.6127271069628932,
+    "monthToDateChangePct": -0.9385999217833452,
+    "sessionHigh": 26.39,
+    "sessionLow": 24.7,
+    "volumePercentile20": 0.95,
+    "absoluteReturnPercentile20": 0.15789473684210525,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-08",
+        "close": 25.41,
+        "volume": 6046544
+      },
       {
         "date": "2026-12-07",
         "close": 25.7,
@@ -163,34 +168,29 @@
         "date": "2026-11-10",
         "close": 25.43,
         "volume": 4599141
-      },
-      {
-        "date": "2026-11-09",
-        "close": 25.59,
-        "volume": 7843916
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 8 completed regular session: USD 25.41 on 6,046,544 shares in the Stock Analysis data. December 9 was still open when checked. Price and volume do not identify covering.",
-    "observedAt": "2026-12-09T20:00:46Z"
+    "note": "December 9 completed session: USD 25.33 on 10,633,833 shares, down 0.31%. Volume alone is not covering; December 10 was still intraday.",
+    "observedAt": "2026-12-10T19:11:11Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
-    "condition": "FALLING_FRESH",
-    "reportedShares": 41054446,
-    "effectiveDate": "2026-11-13",
-    "publishedDate": "2026-11-24",
-    "changeFromPriorPct": -3.16,
-    "pctSharesOutstanding": 8.14,
+    "condition": "RISING_FRESH",
+    "reportedShares": 43516112,
+    "effectiveDate": "2026-11-30",
+    "publishedDate": "2026-12-09",
+    "changeFromPriorPct": 5.99610088515139,
+    "pctSharesOutstanding": 8.619012185906211,
     "providerFloatPctRange": [
-      8.83,
-      9.74
+      9.5,
+      10.33
     ],
     "providerDaysToCoverRange": [
-      6.87
+      5.68
     ],
     "directCoveringEvidence": false,
-    "note": "Two delayed-data providers agree on 41,054,446 shares short as of November 13, published November 24; down 3.16% from October 30. About 8.14% of the prior SEC-reported outstanding share count, below the 20% gate. Providers use different float denominators. Fresh under the 15-day rule, not live and not evidence of covering."
+    "note": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering."
   },
   "borrowPressure": {
     "status": "UNAVAILABLE",
@@ -383,15 +383,15 @@
     {
       "key": "short",
       "label": "Short pressure",
-      "condition": "Reported decline · delayed report stale",
-      "direction": "WEAKENING",
+      "condition": "Reported rise · delayed report within freshness gate",
+      "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "41.05M shares short at November 13, down 3.16%",
-      "interpretation": "November 13 reported short interest is outside the 15-day freshness gate. No current positioning or covering conclusion is supported.",
+      "headline": "43.52M shares short at November 30, up 6.00%",
+      "interpretation": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering.",
       "sourceIds": [
-        "short-chartexchange-2026-11-13-retrieved-2026-11-25",
-        "short-benzinga-2026-11-13-retrieved-2026-11-25",
-        "finra-short-calendar-2026-11-25"
+        "short-chartexchange-2026-11-30-retrieved-2026-12-10",
+        "short-marketbeat-2026-11-30-retrieved-2026-12-10",
+        "short-finra-calendar-2026-12-10"
       ]
     },
     {
@@ -407,11 +407,11 @@
     {
       "key": "options",
       "label": "Options pressure",
-      "condition": "Call-heavy · baseline missing",
-      "direction": "STRENGTHENING",
+      "condition": "Historical options only; no fresh comparable series",
+      "direction": "UNKNOWN",
       "status": "OBSERVED",
       "headline": "Near-term selected expiries show 12.47× call/put volume",
-      "interpretation": "Calls dominate the selected expiries and 57% of observed call volume sits within $1.25 of spot, but there is no historical activity baseline and no observed dealer-hedging loop.",
+      "interpretation": "The stored September 22 table is historical and does not establish current call demand, dealer inventory, or feedback.",
       "sourceIds": [
         "cboe-options-2026-09-22"
       ]
@@ -419,13 +419,13 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Below joint abnormal-activity gate",
+      "condition": "Volume gate met without matching price acceleration",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "USD 25.41 close, down 1.13% in the December 8 session",
-      "interpretation": "December 8 completed regular session: USD 25.41 on 6,046,544 shares in the Stock Analysis data. December 9 was still open when checked. Price and volume do not identify covering.",
+      "headline": "USD 25.33 close, down 0.31% in the December 9 session",
+      "interpretation": "December 9 completed session: USD 25.33 on 10,633,833 shares, down 0.31%. Volume alone is not covering; December 10 was still intraday.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-08-retrieved-2026-12-09"
+        "market-stockanalysis-2026-12-09-retrieved-2026-12-10"
       ]
     },
     {
@@ -503,14 +503,14 @@
   ],
   "whatChanged": {
     "strengthening": [
-      "Primary-source earnings strengthened the fundamental explanation: operating income rose while sales fell."
+      "The delayed report shows 43,516,112 short shares, up 6.00% and above the +5% rising gate."
     ],
     "weakening": [],
     "unchanged": [
-      "December 8 completed market data were below the joint abnormal-activity gate. No proof of covering was found."
+      "No current proof of covering. The 20% elevated-positioning threshold is not met and contingent supply remains a counterweight."
     ],
     "unknown": [
-      "No comparison-ready options series, representative borrow, or new verified delayed short-interest report."
+      "Cboe did not expose a comparison-ready current series; representative borrow remains unavailable."
     ]
   },
   "theses": [
@@ -519,12 +519,13 @@
       "label": "Squeeze thesis",
       "assessment": "POSSIBLE_NOT_PROVEN",
       "fit": "Weak",
-      "summary": "November 13 delayed short interest is 41.05M shares, about 8.14% of the prior outstanding-share count. Completed market activity was below the abnormality gates. Current funding, dealer feedback and direct covering remain unconfirmed.",
+      "summary": "Short shares rose in a delayed report and remain below the 20% elevated-positioning gate. Borrow stress, dealer feedback and covering are unverified.",
       "supports": [
+        "Reported short shares rose 6.00% to 43.52M on the November 30 settlement date.",
         "The $32 warrant exercise window closed, removing up to 59.15M unexercised warrants as future contingent supply"
       ],
       "contradictions": [
-        "November 13 reported short interest fell 3.16% and remains below the 20% outstanding-share gate",
+        "Reported short exposure is about 8.62% of outstanding shares, below the 20% gate.",
         "No direct covering evidence",
         "Borrow channel unknown",
         "Convertible and authorized-share capacity still weaken supply constraint"
@@ -558,7 +559,7 @@
       "supports": [
         "Clear public corporate catalyst history",
         "Remaining convertible and authorized-share capacity",
-        "November 13 reported short interest remains below the 20% outstanding-share gate"
+        "November 30 reported short interest remains below the 20% outstanding-share gate."
       ],
       "contradictions": [
         "Legacy market and selected-options evidence showed elevated activity, but those feeds are not current"
@@ -588,21 +589,10 @@
     "Conversion, ATM issuance, transaction financing, or disclosed warrant exercises materially expand tradeable supply.",
     "Options activity normalizes and no feedback-demand evidence emerges."
   ],
-  "upcomingCatalysts": [
-    {
-      "date": "2026-12-09",
-      "kind": "SHORT_INTEREST",
-      "title": "Next scheduled FINRA short-interest release",
-      "whyItMatters": "The November 30 settlement report is scheduled for publication and will still be delayed, not live positioning.",
-      "certainty": "OFFICIAL_CALENDAR",
-      "sourceIds": [
-        "finra-short-calendar-retrieved-2026-12-05"
-      ]
-    }
-  ],
+  "upcomingCatalysts": [],
   "historicalComparison": {
     "benchmark": "January 2021",
-    "currentShortPctOutstanding": 8.14,
+    "currentShortPctOutstanding": 8.619012185906211,
     "benchmarkShortPctOutstanding": 109.26,
     "benchmarkBorrowFeeApproxPct": 25,
     "currentBorrowFeePct": null,
@@ -1051,6 +1041,50 @@
       "observedAt": "2026-12-09T20:00:46Z",
       "freshness": "RECENT",
       "limitations": "Targeted 10-Q, not an issuer-wide feed. Outstanding count is dated December 3; note principal as of October 31; transfer-agent reconciliation reported separately."
+    },
+    {
+      "id": "short-chartexchange-2026-11-30-retrieved-2026-12-10",
+      "name": "ChartExchange GME short interest",
+      "url": "https://chartexchange.com/symbol/nyse-gme/short-interest/",
+      "tier": 6,
+      "kind": "short_interest",
+      "observedAt": "2026-12-10T19:11:11Z",
+      "effectiveAt": "2026-11-30T00:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Secondary transcription. Reports 43,516,112 settled shares short and uses its own public float denominator; not current positions or evidence of covering."
+    },
+    {
+      "id": "short-marketbeat-2026-11-30-retrieved-2026-12-10",
+      "name": "MarketBeat GameStop short interest",
+      "url": "https://www.marketbeat.com/stocks/NYSE/GME/short-interest/",
+      "tier": 6,
+      "kind": "short_interest",
+      "observedAt": "2026-12-10T19:11:11Z",
+      "effectiveAt": "2026-11-30T00:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Independently displayed secondary transcription agrees on share count and uses a different float denominator. This is not a second underlying reporting feed."
+    },
+    {
+      "id": "short-finra-calendar-2026-12-10",
+      "name": "FINRA 2026 short-interest reporting calendar",
+      "url": "https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest",
+      "tier": 1,
+      "kind": "calendar",
+      "observedAt": "2026-12-10T19:11:11Z",
+      "effectiveAt": "2026-12-09T00:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Calendar confirms November 30 settlement and December 9 publication, not the issuer-specific share count."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-09-retrieved-2026-12-10",
+      "name": "Stock Analysis GameStop completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "observedAt": "2026-12-10T19:11:11Z",
+      "effectiveAt": "2026-12-09T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Uses prior completed close, high/low and consolidated session volume from one preserved provider. Today's intraday row is excluded. Tape is not covering evidence."
     }
   ]
 }
