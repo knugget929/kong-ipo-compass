@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:00:46Z",
+  "updatedAt": "2026-12-10T19:11:11Z",
   "entries": [
+    {
+      "date": "2026-12-10",
+      "state": "ATTENTION",
+      "previousState": "ATTENTION",
+      "transitionKind": "MATERIAL_THESIS_EVENT",
+      "thesisDirection": "STRENGTHENED",
+      "title": "November 30 short interest rises 6% but remains below the structural threshold",
+      "snapshot": "2026-12-10.json",
+      "importantEventIds": [
+        "2026-12-09-short-interest-rise-november-30"
+      ]
+    },
     {
       "date": "2026-12-09",
       "state": "ATTENTION",

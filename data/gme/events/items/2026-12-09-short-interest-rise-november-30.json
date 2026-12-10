@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-09-short-interest-rise-november-30",
+  "occurredAt": "2026-12-09T20:00:00Z",
+  "type": "MATERIAL_THESIS_EVENT",
+  "category": "SHORT_INTEREST",
+  "title": "November 30 short interest rises 6% but remains below the structural threshold",
+  "mechanism": "The delayed settlement report strengthens the short-positioning engine without establishing borrow stress, dealer hedging or covering. Exposure remains below the 20% of shares outstanding elevated-positioning gate.",
+  "observations": [
+    "43,516,112 shares short at November 30, up 2,461,666 from 41,054,446 November 13.",
+    "About 8.62% of the 504,885,143 shares outstanding disclosed for December 3. Differences in provider float denominators are not unexplained changes in share positions."
+  ],
+  "sourceIds": [
+    "short-chartexchange-2026-11-30-retrieved-2026-12-10",
+    "short-marketbeat-2026-11-30-retrieved-2026-12-10",
+    "short-finra-calendar-2026-12-10"
+  ],
+  "stateBefore": "ATTENTION",
+  "stateAfter": "ATTENTION",
+  "stateEffect": "The rising-short threshold is met, but no new elevated-positioning, borrow, covering or dealer-feedback gate is met. The deterministic state is Attention (confidence Medium)."
+}
