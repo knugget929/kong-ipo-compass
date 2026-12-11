@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:11:11Z",
+  "updatedAt": "2026-12-11T19:56:39.000Z",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "state": "ATTENTION",
+      "previousState": "ATTENTION",
+      "transitionKind": "MATERIAL_THESIS_EVENT",
+      "thesisDirection": "WEAKENED",
+      "title": "GameStop files to sell up to 600 million shares through Jefferies",
+      "snapshot": "2026-12-11.json",
+      "importantEventIds": [
+        "2026-12-10-gamestop-600-million-share-atm-program"
+      ]
+    },
     {
       "date": "2026-12-10",
       "state": "ATTENTION",
