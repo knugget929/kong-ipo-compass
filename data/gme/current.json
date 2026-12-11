@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 26,
+  "revision": 27,
   "symbol": "GME",
-  "observedAt": "2026-12-10T19:11:11Z",
-  "snapshotDate": "2026-12-10",
+  "observedAt": "2026-12-11T19:56:39.000Z",
+  "snapshotDate": "2026-12-11",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -19,10 +19,10 @@
     },
     "previous": "ATTENTION",
     "transitionKind": "MATERIAL_THESIS_EVENT",
-    "summary": "The delayed report crosses the Watch's rising-short threshold, but exposure remains below the elevated-positioning threshold. The fresh operating catalyst supports attention; current borrow, dealer feedback and covering remain unverified."
+    "summary": "The ATM prospectus materially weakens the constrained-supply thesis, but does not prove issuance. The state reflects only the existing gates; current borrow stress, covering and dealer feedback remain unverified."
   },
-  "thesisDirection": "STRENGTHENED",
-  "interpretation": "Short positioning strengthened on a delayed settlement report but does not establish live positioning or forced buying. Quarterly earnings and ordinary repricing remain competing explanations. Convertible and authorized-share capacity remain opposing supply.",
+  "thesisDirection": "WEAKENED",
+  "interpretation": "The new offering capacity supplies a credible non-squeeze explanation for repricing and weakens any assumption that the supply of tradable shares is fixed. Potential issuance is not completed issuance. The November 30 short-interest report is delayed, and fresh options and borrow evidence remain unavailable.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -48,7 +48,7 @@
       "severeDislocation": null
     },
     "catalyst": {
-      "materialDemandCatalyst": true
+      "materialDemandCatalyst": false
     },
     "supply": {
       "expanding": false
@@ -57,18 +57,23 @@
   "market": {
     "status": "OBSERVED",
     "condition": "NORMAL",
-    "last": 25.33,
-    "dayChangePct": -0.31483667847305163,
-    "dayVolume": 10633833,
-    "referenceAverageVolume": 6593696.45,
-    "relativeVolume": 1.6127271069628932,
-    "monthToDateChangePct": -0.9385999217833452,
-    "sessionHigh": 26.39,
-    "sessionLow": 24.7,
-    "volumePercentile20": 0.95,
-    "absoluteReturnPercentile20": 0.15789473684210525,
+    "last": 25.23,
+    "dayChangePct": -0.39478878799841244,
+    "dayVolume": 10133688,
+    "referenceAverageVolume": 6895431.05,
+    "relativeVolume": 1.4696235705235572,
+    "monthToDateChangePct": -1.329683222526401,
+    "sessionHigh": 25.56,
+    "sessionLow": 24.83,
+    "volumePercentile20": 0.9,
+    "absoluteReturnPercentile20": 0.21052631578947367,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-09",
+        "close": 25.33,
+        "volume": 10633833
+      },
       {
         "date": "2026-12-08",
         "close": 25.41,
@@ -163,16 +168,11 @@
         "date": "2026-11-11",
         "close": 25.55,
         "volume": 3965145
-      },
-      {
-        "date": "2026-11-10",
-        "close": 25.43,
-        "volume": 4599141
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 9 completed session: USD 25.33 on 10,633,833 shares, down 0.31%. Volume alone is not covering; December 10 was still intraday.",
-    "observedAt": "2026-12-10T19:11:11Z"
+    "note": "December 10 completed session: USD 25.23 on 10,133,688 shares from the same Stock Analysis series, down 0.39%. The after-hours filing is not evidence of covering, and the December 11 session is not yet final.",
+    "observedAt": "2026-12-11T19:56:39.000Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -377,7 +377,7 @@
     "atmSharesSoldLastSixMonths": 0,
     "repurchaseAuthorization": 2000000000,
     "repurchasesUsed": 0,
-    "note": "The 10-Q reports 504,885,143 shares outstanding at December 3 and final transfer-agent reconciliation of 46,996 lifetime warrant exercises. Unexercised warrants expired. USD 2.8B of convertible-note principal remained at October 31; authorized capacity remains 2.5B shares. Capacity is not actual future issuance."
+    "note": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence."
   },
   "engines": [
     {
@@ -422,20 +422,20 @@
       "condition": "Volume gate met without matching price acceleration",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "USD 25.33 close, down 0.31% in the December 9 session",
-      "interpretation": "December 9 completed session: USD 25.33 on 10,633,833 shares, down 0.31%. Volume alone is not covering; December 10 was still intraday.",
+      "headline": "USD 25.23 December 10 close, down 0.39%",
+      "interpretation": "December 10 completed session: USD 25.23 on 10,133,688 shares from the same Stock Analysis series, down 0.39%. The after-hours filing is not evidence of covering, and the December 11 session is not yet final.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-09-retrieved-2026-12-10"
+        "market-stockanalysis-2026-12-10-retrieved-2026-12-11"
       ]
     },
     {
       "key": "catalyst",
       "label": "Catalyst engine",
-      "condition": "Recent primary catalyst",
-      "direction": "STRENGTHENING",
+      "condition": "Prior operating catalyst outside recency window",
+      "direction": "UNCHANGED",
       "status": "OBSERVED",
       "headline": "Q3 operating income nearly quadrupled; 10-Q quantifies warrant exercises",
-      "interpretation": "The December 8 Q3 results strengthen the operating-improvement explanation and are a fresh primary catalyst. They do not establish forced buying.",
+      "interpretation": "The December 8 earnings release remains an operating observation, but has aged out of the three-day demand gate. The ATM filing is a supply event, not a positive demand catalyst.",
       "sourceIds": [
         "gme-q3-results-2026-12-08",
         "gme-10q-2026-12-08",
@@ -448,12 +448,14 @@
     {
       "key": "supply",
       "label": "Supply / dilution",
-      "condition": "Opposing",
+      "condition": "Opposing · material potential ATM supply",
       "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "Warrants expired; 46,996 lifetime exercises disclosed",
-      "interpretation": "The 10-Q reports 504,885,143 shares outstanding at December 3 and final transfer-agent reconciliation of 46,996 lifetime warrant exercises. Unexercised warrants expired. USD 2.8B of convertible-note principal remained at October 31; authorized capacity remains 2.5B shares. Capacity is not actual future issuance.",
+      "headline": "New ATM prospectus covers up to 600M shares",
+      "interpretation": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence.",
       "sourceIds": [
+        "sec-gme-424b5-2026-12-10-retrieved-2026-12-11",
+        "sec-gme-8k-2026-12-10-retrieved-2026-12-11",
         "gme-10q-2026-12-08",
         "gme-10q-2026-09-09",
         "gme-note-exchange-2026-09-03",
@@ -498,19 +500,21 @@
       "from": "supply",
       "to": "market",
       "status": "OPPOSING",
-      "label": "warrant outlet closed; other supply remains"
+      "label": "ATM capacity opposes a constrained supply thesis; sales unverified"
     }
   ],
   "whatChanged": {
     "strengthening": [
-      "The delayed report shows 43,516,112 short shares, up 6.00% and above the +5% rising gate."
+      "The disclosed offering strengthens the opposing supply mechanism."
     ],
-    "weakening": [],
+    "weakening": [
+      "Potential sales of up to 600 million shares weaken the constrained-supply premise of a squeeze."
+    ],
     "unchanged": [
-      "No current proof of covering. The 20% elevated-positioning threshold is not met and contingent supply remains a counterweight."
+      "No verified new share sales, direct covering or dealer-feedback evidence. The November 30 short report remains below the elevated-positioning threshold."
     ],
     "unknown": [
-      "Cboe did not expose a comparison-ready current series; representative borrow remains unavailable."
+      "Actual timing, prices and quantities sold through Jefferies; comparable current options and representative borrow data."
     ]
   },
   "theses": [
@@ -519,7 +523,7 @@
       "label": "Squeeze thesis",
       "assessment": "POSSIBLE_NOT_PROVEN",
       "fit": "Weak",
-      "summary": "Short shares rose in a delayed report and remain below the 20% elevated-positioning gate. Borrow stress, dealer feedback and covering are unverified.",
+      "summary": "Short interest rose on a delayed report but remains below the positioning gate. The newly disclosed ATM capacity further weakens the constrained-supply premise; actual sales and forced buying are not verified.",
       "supports": [
         "Reported short shares rose 6.00% to 43.52M on the November 30 settlement date.",
         "The $32 warrant exercise window closed, removing up to 59.15M unexercised warrants as future contingent supply"
@@ -528,7 +532,8 @@
         "Reported short exposure is about 8.62% of outstanding shares, below the 20% gate.",
         "No direct covering evidence",
         "Borrow channel unknown",
-        "Convertible and authorized-share capacity still weaken supply constraint"
+        "Convertible and authorized-share capacity still weaken supply constraint",
+        "A December 10 prospectus covers potential sales through Jefferies of up to 600 million shares; issuance is not established."
       ]
     },
     {
@@ -547,7 +552,8 @@
       "contradictions": [
         "Net sales fell 9.1% year on year.",
         "Revenue remains lower year over year",
-        "Options activity may be amplifying the move"
+        "Options activity may be amplifying the move",
+        "Potential dilution under the ATM program remains distinct from operating results."
       ]
     },
     {
@@ -555,8 +561,9 @@
       "label": "Normal-market / no-squeeze",
       "assessment": "PLAUSIBLE",
       "fit": "Strong",
-      "summary": "The measured trading activity is compatible with ordinary repricing; no forced-buying mechanism is confirmed.",
+      "summary": "Repricing in response to a public supply disclosure is plausible without assuming forced buying. Actual share sales or a causal attribution from price alone are not verified.",
       "supports": [
+        "The December 10 ATM prospectus introduced a material potential supply factor.",
         "Clear public corporate catalyst history",
         "Remaining convertible and authorized-share capacity",
         "November 30 reported short interest remains below the 20% outstanding-share gate."
@@ -587,7 +594,8 @@
     "Borrow remains readily available at ordinary fees during continued price strength.",
     "The move persists only as a corporate repricing with normal liquidity and no positioning stress.",
     "Conversion, ATM issuance, transaction financing, or disclosed warrant exercises materially expand tradeable supply.",
-    "Options activity normalizes and no feedback-demand evidence emerges."
+    "Options activity normalizes and no feedback-demand evidence emerges.",
+    "Watch future official issuance, proceeds or share-count disclosures for evidence that ATM capacity has become actual supply."
   ],
   "upcomingCatalysts": [],
   "historicalComparison": {
@@ -1085,6 +1093,39 @@
       "effectiveAt": "2026-12-09T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Uses prior completed close, high/low and consolidated session volume from one preserved provider. Today's intraday row is excluded. Tape is not covering evidence."
+    },
+    {
+      "id": "sec-gme-424b5-2026-12-10-retrieved-2026-12-11",
+      "name": "SEC EDGAR GameStop 424B5 prospectus supplement and acceptance record",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/0001193125-26-493254-index.htm",
+      "tier": 1,
+      "kind": "capital_structure",
+      "effectiveAt": "2026-12-10T21:21:56Z",
+      "observedAt": "2026-12-11T19:56:39.000Z",
+      "freshness": "RECENT",
+      "limitations": "Potential at-the-market sales through Jefferies, not evidence of actual sales or proceeds."
+    },
+    {
+      "id": "sec-gme-8k-2026-12-10-retrieved-2026-12-11",
+      "name": "SEC EDGAR GameStop December 10 Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm",
+      "tier": 1,
+      "kind": "capital_structure",
+      "effectiveAt": "2026-12-10T21:25:40Z",
+      "observedAt": "2026-12-11T19:56:39.000Z",
+      "freshness": "RECENT",
+      "limitations": "Confirms up to 600 million shares under the existing May 2024 sales agreement; does not establish sales."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-10-retrieved-2026-12-11",
+      "name": "Stock Analysis GameStop completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "effectiveAt": "2026-12-10T21:00:00Z",
+      "observedAt": "2026-12-11T19:56:39.000Z",
+      "freshness": "RECENT",
+      "limitations": "Uses previous completed regular session from the same series as the baseline. Excludes the December 11 session while it is open. Volume differs between providers; price and volume do not establish covering."
     }
   ]
 }

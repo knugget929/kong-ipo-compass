@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:11:11Z",
+  "updatedAt": "2026-12-11T19:56:39.000Z",
   "items": [
+    {
+      "id": "2026-12-10-gamestop-600-million-share-atm-program",
+      "occurredAt": "2026-12-10T21:21:56Z",
+      "type": "MATERIAL_THESIS_EVENT",
+      "category": "SUPPLY_DILUTION",
+      "title": "GameStop files to sell up to 600 million shares through Jefferies",
+      "path": "items/2026-12-10-gamestop-600-million-share-atm-program.json"
+    },
     {
       "id": "2026-12-09-short-interest-rise-november-30",
       "occurredAt": "2026-12-09T20:00:00Z",

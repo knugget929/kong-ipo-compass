@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-10-gamestop-600-million-share-atm-program",
+  "occurredAt": "2026-12-10T21:21:56Z",
+  "type": "MATERIAL_THESIS_EVENT",
+  "category": "SUPPLY_DILUTION",
+  "title": "GameStop files to sell up to 600 million shares through Jefferies",
+  "mechanism": "The disclosed offering makes a large source of discretionary share supply available and weakens the constrained-supply squeeze mechanism. Registration is not actual issuance and is not treated as completed issuance or outstanding shares in the deterministic gates.",
+  "observations": [
+    "SEC Form 424B5 and 8-K disclose potential at-the-market sales of up to 600 million Class A shares through Jefferies under an existing sales agreement.",
+    "That maximum is about 119% of the 504,885,143 shares outstanding reported for December 3. Neither filing establishes shares sold or proceeds."
+  ],
+  "sourceIds": [
+    "sec-gme-424b5-2026-12-10-retrieved-2026-12-11",
+    "sec-gme-8k-2026-12-10-retrieved-2026-12-11"
+  ],
+  "stateBefore": "ATTENTION",
+  "stateAfter": "ATTENTION",
+  "stateEffect": "Constrained supply weakens. The deterministic state is Attention (Medium confidence); the capacity is not entered as issued shares or active warrants."
+}
