@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:56:39.000Z",
+  "updatedAt": "2026-12-12T19:46:20.000Z",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "state": "ATTENTION",
+      "previousState": "ATTENTION",
+      "transitionKind": "ROUTINE_UPDATE",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "Friday downside move crosses the absolute-return gate",
+      "snapshot": "2026-12-12.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-11",
       "state": "ATTENTION",

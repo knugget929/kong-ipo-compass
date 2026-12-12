@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 27,
+  "revision": 28,
   "symbol": "GME",
-  "observedAt": "2026-12-11T19:56:39.000Z",
-  "snapshotDate": "2026-12-11",
+  "observedAt": "2026-12-12T19:46:20.000Z",
+  "snapshotDate": "2026-12-12",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -18,11 +18,11 @@
       "reason": "One important mechanism remains unavailable."
     },
     "previous": "ATTENTION",
-    "transitionKind": "MATERIAL_THESIS_EVENT",
-    "summary": "The ATM prospectus materially weakens the constrained-supply thesis, but does not prove issuance. The state reflects only the existing gates; current borrow stress, covering and dealer feedback remain unverified."
+    "transitionKind": "ROUTINE_UPDATE",
+    "summary": "Friday's downside move crosses the absolute-return gate and traded on abnormal volume. The state reflects market activity rather than verified forced buying. The previously disclosed offering capacity could expand supply, but actual sales remain unverified."
   },
-  "thesisDirection": "WEAKENED",
-  "interpretation": "The new offering capacity supplies a credible non-squeeze explanation for repricing and weakens any assumption that the supply of tradable shares is fixed. Potential issuance is not completed issuance. The November 30 short-interest report is delayed, and fresh options and borrow evidence remain unavailable.",
+  "thesisDirection": "MATERIALLY_UNCHANGED",
+  "interpretation": "Repricing after the offering disclosure is compatible with a no-squeeze explanation, but price does not establish the cause or whether any shares sold. Delayed short interest remains below the elevated-positioning gate; comparable current options, representative borrow and covering are not verified.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -44,7 +44,7 @@
     },
     "market": {
       "abnormalVolume": true,
-      "priceAcceleration": false,
+      "priceAcceleration": true,
       "severeDislocation": null
     },
     "catalyst": {
@@ -56,19 +56,24 @@
   },
   "market": {
     "status": "OBSERVED",
-    "condition": "NORMAL",
-    "last": 25.23,
-    "dayChangePct": -0.39478878799841244,
-    "dayVolume": 10133688,
-    "referenceAverageVolume": 6895431.05,
-    "relativeVolume": 1.4696235705235572,
-    "monthToDateChangePct": -1.329683222526401,
-    "sessionHigh": 25.56,
-    "sessionLow": 24.83,
-    "volumePercentile20": 0.9,
-    "absoluteReturnPercentile20": 0.21052631578947367,
+    "condition": "ABNORMAL_DOWNSIDE_TAPE",
+    "last": 20.8,
+    "dayChangePct": -17.55846214823622,
+    "dayVolume": 35786079,
+    "referenceAverageVolume": 7203858.2,
+    "relativeVolume": 4.96762679198766,
+    "monthToDateChangePct": -18.65467344544388,
+    "sessionHigh": 22.99,
+    "sessionLow": 20.75,
+    "volumePercentile20": 1,
+    "absoluteReturnPercentile20": 1,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-10",
+        "close": 25.23,
+        "volume": 10133688
+      },
       {
         "date": "2026-12-09",
         "close": 25.33,
@@ -163,16 +168,11 @@
         "date": "2026-11-12",
         "close": 25.62,
         "volume": 4274178
-      },
-      {
-        "date": "2026-11-11",
-        "close": 25.55,
-        "volume": 3965145
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 10 completed session: USD 25.23 on 10,133,688 shares from the same Stock Analysis series, down 0.39%. The after-hours filing is not evidence of covering, and the December 11 session is not yet final.",
-    "observedAt": "2026-12-11T19:56:39.000Z"
+    "note": "December 11 completed session closed at USD 20.80, down 17.56%, on 35,786,079 shares. The magnitude and volume cross the model's thresholds; the move was down. Tape alone does not prove covering, dealer feedback or issuance.",
+    "observedAt": "2026-12-12T19:46:20.000Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -419,13 +419,13 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Volume gate met without matching price acceleration",
+      "condition": "Abnormal volume and absolute move · downside",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "USD 25.23 December 10 close, down 0.39%",
-      "interpretation": "December 10 completed session: USD 25.23 on 10,133,688 shares from the same Stock Analysis series, down 0.39%. The after-hours filing is not evidence of covering, and the December 11 session is not yet final.",
+      "headline": "USD 20.80 on 35.79M shares; down 17.56% Friday",
+      "interpretation": "December 11 completed session closed at USD 20.80, down 17.56%, on 35,786,079 shares. The magnitude and volume cross the model's thresholds; the move was down. Tape alone does not prove covering, dealer feedback or issuance.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-10-retrieved-2026-12-11"
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-12"
       ]
     },
     {
@@ -505,16 +505,14 @@
   ],
   "whatChanged": {
     "strengthening": [
-      "The disclosed offering strengthens the opposing supply mechanism."
+      "The absolute-price-move gate is now met on the downside; volume remains above the abnormal-volume threshold. This is tape evidence, not squeeze confirmation."
     ],
-    "weakening": [
-      "Potential sales of up to 600 million shares weaken the constrained-supply premise of a squeeze."
-    ],
+    "weakening": [],
     "unchanged": [
-      "No verified new share sales, direct covering or dealer-feedback evidence. The November 30 short report remains below the elevated-positioning threshold."
+      "The December 10 prospectus allows up to 600 million potential ATM shares; no change to the already recorded supply observation. The November 30 short-interest report remains delayed and below the elevated-positioning gate."
     ],
     "unknown": [
-      "Actual timing, prices and quantities sold through Jefferies; comparable current options and representative borrow data."
+      "Actual ATM sales, dealer feedback, direct covering and representative current borrow stress are not verified."
     ]
   },
   "theses": [
@@ -1126,6 +1124,17 @@
       "observedAt": "2026-12-11T19:56:39.000Z",
       "freshness": "RECENT",
       "limitations": "Uses previous completed regular session from the same series as the baseline. Excludes the December 11 session while it is open. Volume differs between providers; price and volume do not establish covering."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-11-retrieved-2026-12-12",
+      "name": "Stock Analysis GameStop completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "effectiveAt": "2026-12-11T21:00:00Z",
+      "observedAt": "2026-12-12T19:46:20.000Z",
+      "freshness": "RECENT",
+      "limitations": "Uses the completed Friday regular-session row from the same series as the reference window. Consolidated volume varies slightly across vendors. Price and volume do not identify who traded, dealer hedging or any actual offering sales."
     }
   ]
 }
