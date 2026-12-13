@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 28,
+  "revision": 29,
   "symbol": "GME",
-  "observedAt": "2026-12-12T19:46:20.000Z",
-  "snapshotDate": "2026-12-12",
+  "observedAt": "2026-12-13T19:48:04.000Z",
+  "snapshotDate": "2026-12-13",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -19,10 +19,10 @@
     },
     "previous": "ATTENTION",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "Friday's downside move crosses the absolute-return gate and traded on abnormal volume. The state reflects market activity rather than verified forced buying. The previously disclosed offering capacity could expand supply, but actual sales remain unverified."
+    "summary": "Friday's confirmed downside and abnormal volume remain the latest completed tape evidence. This is not evidence of forced buying. The previously disclosed potential offering remains an opposing supply factor; actual sales are unverified."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "Repricing after the offering disclosure is compatible with a no-squeeze explanation, but price does not establish the cause or whether any shares sold. Delayed short interest remains below the elevated-positioning gate; comparable current options, representative borrow and covering are not verified.",
+  "interpretation": "The latest rechecked market evidence is still Friday's session. The price decline does not establish its cause, direct covering, dealer activity or offering sales. The last reported short position is delayed and below the elevated-positioning gate.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -171,8 +171,8 @@
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 11 completed session closed at USD 20.80, down 17.56%, on 35,786,079 shares. The magnitude and volume cross the model's thresholds; the move was down. Tape alone does not prove covering, dealer feedback or issuance.",
-    "observedAt": "2026-12-12T19:46:20.000Z"
+    "note": "December 11 completed regular session was rechecked Sunday: USD 20.80, down 17.56%, on 35,786,079 shares in the same consolidated series. No new Sunday session. Tape does not verify covering, dealer feedback or actual issuance.",
+    "observedAt": "2026-12-13T19:48:04.000Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -425,7 +425,8 @@
       "headline": "USD 20.80 on 35.79M shares; down 17.56% Friday",
       "interpretation": "December 11 completed session closed at USD 20.80, down 17.56%, on 35,786,079 shares. The magnitude and volume cross the model's thresholds; the move was down. Tape alone does not prove covering, dealer feedback or issuance.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-11-retrieved-2026-12-12"
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-12",
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-13"
       ]
     },
     {
@@ -504,15 +505,13 @@
     }
   ],
   "whatChanged": {
-    "strengthening": [
-      "The absolute-price-move gate is now met on the downside; volume remains above the abnormal-volume threshold. This is tape evidence, not squeeze confirmation."
-    ],
+    "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "The December 10 prospectus allows up to 600 million potential ATM shares; no change to the already recorded supply observation. The November 30 short-interest report remains delayed and below the elevated-positioning gate."
+      "Rechecked the same December 11 price and volume, November 30 settled short share count, and the previously disclosed conditional offering capacity."
     ],
     "unknown": [
-      "Actual ATM sales, dealer feedback, direct covering and representative current borrow stress are not verified."
+      "Direct covering, current comparable options history, representative borrow stress, new offering sales and full issuer-feed coverage were not independently verified."
     ]
   },
   "theses": [
@@ -1016,17 +1015,6 @@
       "limitations": "Targeted filing was reverified. It does not establish a completed eBay deal. The issuer-wide submissions feed was not independently accessible."
     },
     {
-      "id": "market-stockanalysis-2026-12-08-retrieved-2026-12-09",
-      "name": "Stock Analysis GME completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "effectiveAt": "2026-12-08T21:00:00Z",
-      "observedAt": "2026-12-09T20:00:46Z",
-      "freshness": "RECENT",
-      "limitations": "December 8 completed session. December 9 intraday data excluded. Use this single provider's consolidated session volumes; volume can differ from other providers."
-    },
-    {
       "id": "gme-q3-results-2026-12-08",
       "name": "GameStop third-quarter results",
       "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
@@ -1135,6 +1123,17 @@
       "observedAt": "2026-12-12T19:46:20.000Z",
       "freshness": "RECENT",
       "limitations": "Uses the completed Friday regular-session row from the same series as the reference window. Consolidated volume varies slightly across vendors. Price and volume do not identify who traded, dealer hedging or any actual offering sales."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-11-retrieved-2026-12-13",
+      "name": "Stock Analysis GameStop regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "observedAt": "2026-12-13T19:48:04.000Z",
+      "effectiveAt": "2026-12-11T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Exact recheck of the previous completed Friday session using the same provider. Not a new market session, direct covering measurement or proof of offering sales."
     }
   ]
 }
