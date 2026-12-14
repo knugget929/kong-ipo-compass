@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T19:48:04.000Z",
+  "updatedAt": "2026-12-14T19:44:50.000Z",
   "entries": [
+    {
+      "date": "2026-12-14",
+      "state": "ATTENTION",
+      "previousState": "ATTENTION",
+      "transitionKind": "ROUTINE_UPDATE",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "Rechecked Friday regular-session tape before the Monday close",
+      "snapshot": "2026-12-14.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-13",
       "state": "ATTENTION",

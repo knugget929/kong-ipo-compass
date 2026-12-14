@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-13T19:48:04.000Z",
-  "lastSuccessfulSnapshotAt": "2026-12-13T19:48:04.000Z",
+  "lastAttemptAt": "2026-12-14T19:44:50.000Z",
+  "lastSuccessfulSnapshotAt": "2026-12-14T19:44:50.000Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Rechecked the same December 11 regular-session market data and November 30 delayed short-interest count. The December 10 SEC filing was individually accessible, but issuer-wide submissions and a fresh company feed were not verified. Cboe yielded no comparable options history; the single-broker borrow quote cannot establish representative market stress.",
+  "summary": "Rechecked the December 11 completed price, revised volume, and November 30 settled short-interest count; Monday was still open. The December 10 SEC filing and December 8 issuer release are accessible, but complete issuer-feed monitoring was not verified. No comparable Cboe options history or representative borrow data was verified.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-13T19:48:04.000Z"
+      "lastSuccessAt": "2026-12-14T19:44:50.000Z"
     },
     {
       "key": "options",
@@ -29,7 +29,7 @@
     {
       "key": "short_interest",
       "status": "OK",
-      "lastSuccessAt": "2026-12-13T19:48:04.000Z"
+      "lastSuccessAt": "2026-12-14T19:44:50.000Z"
     },
     {
       "key": "borrow",

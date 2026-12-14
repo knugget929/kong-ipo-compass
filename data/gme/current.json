@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 29,
+  "revision": 30,
   "symbol": "GME",
-  "observedAt": "2026-12-13T19:48:04.000Z",
-  "snapshotDate": "2026-12-13",
+  "observedAt": "2026-12-14T19:44:50.000Z",
+  "snapshotDate": "2026-12-14",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -19,10 +19,10 @@
     },
     "previous": "ATTENTION",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "Friday's confirmed downside and abnormal volume remain the latest completed tape evidence. This is not evidence of forced buying. The previously disclosed potential offering remains an opposing supply factor; actual sales are unverified."
+    "summary": "The same completed downside session and abnormal volume are still the latest verified market evidence; the volume revision did not change the gates. Potential ATM supply remains an opposing factor, not evidence of executed sales."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The latest rechecked market evidence is still Friday's session. The price decline does not establish its cause, direct covering, dealer activity or offering sales. The last reported short position is delayed and below the elevated-positioning gate.",
+  "interpretation": "The latest completed session still shows an abnormal downside move. A modest provider volume revision did not change its interpretation. The November 30 short count is delayed and not elevated; Monday intraday data, options feedback, representative borrow stress and actual ATM sales are not established.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -59,9 +59,9 @@
     "condition": "ABNORMAL_DOWNSIDE_TAPE",
     "last": 20.8,
     "dayChangePct": -17.55846214823622,
-    "dayVolume": 35786079,
+    "dayVolume": 35829872,
     "referenceAverageVolume": 7203858.2,
-    "relativeVolume": 4.96762679198766,
+    "relativeVolume": 4.973705895543585,
     "monthToDateChangePct": -18.65467344544388,
     "sessionHigh": 22.99,
     "sessionLow": 20.75,
@@ -171,8 +171,8 @@
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 11 completed regular session was rechecked Sunday: USD 20.80, down 17.56%, on 35,786,079 shares in the same consolidated series. No new Sunday session. Tape does not verify covering, dealer feedback or actual issuance.",
-    "observedAt": "2026-12-13T19:48:04.000Z"
+    "note": "December 11 remained the latest completed regular session at the time of retrieval: USD 20.80, down 17.56%. The same provider revised volume to 35,829,872. Monday intraday data and causal claims are excluded.",
+    "observedAt": "2026-12-14T19:44:50.000Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -391,7 +391,8 @@
       "sourceIds": [
         "short-chartexchange-2026-11-30-retrieved-2026-12-10",
         "short-marketbeat-2026-11-30-retrieved-2026-12-10",
-        "short-finra-calendar-2026-12-10"
+        "short-finra-calendar-2026-12-10",
+        "short-chartexchange-2026-11-30-retrieved-2026-12-14"
       ]
     },
     {
@@ -422,11 +423,12 @@
       "condition": "Abnormal volume and absolute move · downside",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "USD 20.80 on 35.79M shares; down 17.56% Friday",
-      "interpretation": "December 11 completed session closed at USD 20.80, down 17.56%, on 35,786,079 shares. The magnitude and volume cross the model's thresholds; the move was down. Tape alone does not prove covering, dealer feedback or issuance.",
+      "headline": "USD 20.80 on 35.83M shares; down 17.56% Friday",
+      "interpretation": "Friday remains the latest completed session; the provider revised volume to 35,829,872. The revision did not change the abnormal volume or absolute-return gates. Tape does not prove covering, dealer feedback or actual ATM issuance.",
       "sourceIds": [
         "market-stockanalysis-2026-12-11-retrieved-2026-12-12",
-        "market-stockanalysis-2026-12-11-retrieved-2026-12-13"
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-13",
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-14"
       ]
     },
     {
@@ -508,10 +510,11 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "Rechecked the same December 11 price and volume, November 30 settled short share count, and the previously disclosed conditional offering capacity."
+      "The Friday close and model gates remain unchanged after the provider volume revision. The November 30 settled short count was rechecked.",
+      "The December 10 offering filing establishes potential, not actual, additional supply."
     ],
     "unknown": [
-      "Direct covering, current comparable options history, representative borrow stress, new offering sales and full issuer-feed coverage were not independently verified."
+      "Monday regular-session close was not yet available. No comparable Cboe options series or representative borrow quote was verified. SEC and investor-relations coverage was incomplete; actual ATM sales and short covering remain unverified."
     ]
   },
   "theses": [
@@ -1070,17 +1073,6 @@
       "limitations": "Calendar confirms November 30 settlement and December 9 publication, not the issuer-specific share count."
     },
     {
-      "id": "market-stockanalysis-2026-12-09-retrieved-2026-12-10",
-      "name": "Stock Analysis GameStop completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "observedAt": "2026-12-10T19:11:11Z",
-      "effectiveAt": "2026-12-09T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "Uses prior completed close, high/low and consolidated session volume from one preserved provider. Today's intraday row is excluded. Tape is not covering evidence."
-    },
-    {
       "id": "sec-gme-424b5-2026-12-10-retrieved-2026-12-11",
       "name": "SEC EDGAR GameStop 424B5 prospectus supplement and acceptance record",
       "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/0001193125-26-493254-index.htm",
@@ -1134,6 +1126,28 @@
       "effectiveAt": "2026-12-11T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Exact recheck of the previous completed Friday session using the same provider. Not a new market session, direct covering measurement or proof of offering sales."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-11-retrieved-2026-12-14",
+      "name": "Stock Analysis GameStop completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "tier": 3,
+      "kind": "market",
+      "observedAt": "2026-12-14T19:44:50.000Z",
+      "effectiveAt": "2026-12-11T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Monday row still intraday and excluded. Same provider shows a modest upward revision to Friday consolidated volume; close and range did not change. Vendor volumes vary, and tape does not identify covering, dealer activity, or offering sales."
+    },
+    {
+      "id": "short-chartexchange-2026-11-30-retrieved-2026-12-14",
+      "name": "ChartExchange GameStop November 30 settled short interest",
+      "url": "https://chartexchange.com/symbol/nyse-gme/short-interest/",
+      "tier": 6,
+      "kind": "short_interest",
+      "observedAt": "2026-12-14T19:44:50.000Z",
+      "effectiveAt": "2026-11-30T00:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Same delayed settlement reported on the retrieved table. Secondary transcription and provider-specific float/volume denominators; not live positioning or evidence of covering."
     }
   ]
 }
