@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:56:39.000Z",
+  "updatedAt": "2026-12-15T20:01:14.000Z",
   "items": [
+    {
+      "id": "2026-12-15-gamestop-ceo-option-approval-deadline",
+      "occurredAt": "2026-12-15T11:42:39Z",
+      "type": "MATERIAL_THESIS_EVENT",
+      "category": "SUPPLY_DILUTION",
+      "title": "GameStop extends shareholder approval window for existing CEO option award",
+      "path": "items/2026-12-15-gamestop-ceo-option-approval-deadline.json"
+    },
     {
       "id": "2026-12-10-gamestop-600-million-share-atm-program",
       "occurredAt": "2026-12-10T21:21:56Z",

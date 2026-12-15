@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T19:44:50.000Z",
+  "updatedAt": "2026-12-15T20:01:14.000Z",
   "entries": [
+    {
+      "date": "2026-12-15",
+      "state": "ATTENTION",
+      "previousState": "ATTENTION",
+      "transitionKind": "MATERIAL_THESIS_EVENT",
+      "thesisDirection": "WEAKENED",
+      "title": "GameStop extends shareholder approval window for existing CEO option award",
+      "snapshot": "2026-12-15.json",
+      "importantEventIds": [
+        "2026-12-15-gamestop-ceo-option-approval-deadline"
+      ]
+    },
     {
       "date": "2026-12-14",
       "state": "ATTENTION",

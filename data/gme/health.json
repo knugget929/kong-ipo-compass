@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-14T19:44:50.000Z",
-  "lastSuccessfulSnapshotAt": "2026-12-14T19:44:50.000Z",
-  "runKind": "ROUTINE_UPDATE",
+  "lastAttemptAt": "2026-12-15T20:01:14.000Z",
+  "lastSuccessfulSnapshotAt": "2026-12-15T20:01:14.000Z",
+  "runKind": "MATERIAL_THESIS_EVENT",
   "status": "DEGRADED",
-  "summary": "Rechecked the December 11 completed price, revised volume, and November 30 settled short-interest count; Monday was still open. The December 10 SEC filing and December 8 issuer release are accessible, but complete issuer-feed monitoring was not verified. No comparable Cboe options history or representative borrow data was verified.",
+  "summary": "December 14 completed tape and delayed November 30 short interest were verified. SEC 8-K and original award disclosure were retrieved; the broad company feed, comparable recent options and representative borrow remain incomplete.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-14T19:44:50.000Z"
+      "lastSuccessAt": "2026-12-15T20:01:14.000Z"
     },
     {
       "key": "options",
@@ -18,8 +18,8 @@
     },
     {
       "key": "sec",
-      "status": "STALE",
-      "lastSuccessAt": "2026-12-12T19:46:20.000Z"
+      "status": "OK",
+      "lastSuccessAt": "2026-12-15T20:01:14.000Z"
     },
     {
       "key": "company",
@@ -29,7 +29,7 @@
     {
       "key": "short_interest",
       "status": "OK",
-      "lastSuccessAt": "2026-12-14T19:44:50.000Z"
+      "lastSuccessAt": "2026-12-15T20:01:14.000Z"
     },
     {
       "key": "borrow",
