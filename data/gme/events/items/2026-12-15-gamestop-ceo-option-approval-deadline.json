@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-15-gamestop-ceo-option-approval-deadline",
+  "occurredAt": "2026-12-15T11:42:39Z",
+  "type": "MATERIAL_THESIS_EVENT",
+  "category": "SUPPLY_DILUTION",
+  "title": "GameStop extends shareholder approval window for existing CEO option award",
+  "mechanism": "The filing keeps a sizeable contingent dilution pathway open for longer. The award size and strike were disclosed in January, not added by this amendment, and the existing ATM is separate. The deterministic supply-issued gate is not upgraded by an unapproved equity award.",
+  "observations": [
+    "The amendment, entered December 14 and disclosed December 15, extends stockholder approval to 36 months after the January 6, 2026 grant.",
+    "The original award provides options on up to 171,537,327 shares at USD 20.66 per share. Shareholder approval and performance conditions apply, and the amendment does not report issuance."
+  ],
+  "sourceIds": [
+    "sec-gme-ceo-award-amendment-2026-12-15",
+    "sec-gme-ceo-award-original-2026-01-07"
+  ],
+  "stateBefore": "ATTENTION",
+  "stateAfter": "ATTENTION",
+  "stateEffect": "Contingent supply remains opposing. Computed Attention (Medium confidence); the short settlement fell outside the freshness gate. No direct covering or issuance inferred."
+}

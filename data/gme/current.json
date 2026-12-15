@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 30,
+  "revision": 31,
   "symbol": "GME",
-  "observedAt": "2026-12-14T19:44:50.000Z",
-  "snapshotDate": "2026-12-14",
+  "observedAt": "2026-12-15T20:01:14.000Z",
+  "snapshotDate": "2026-12-15",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -15,14 +15,14 @@
     "confidence": {
       "key": "MEDIUM",
       "label": "Medium",
-      "reason": "One important mechanism remains unavailable."
+      "reason": "Coverage is broad, but at least one structural signal is delayed or stale."
     },
     "previous": "ATTENTION",
-    "transitionKind": "ROUTINE_UPDATE",
-    "summary": "The same completed downside session and abnormal volume are still the latest verified market evidence; the volume revision did not change the gates. Potential ATM supply remains an opposing factor, not evidence of executed sales."
+    "transitionKind": "MATERIAL_THESIS_EVENT",
+    "summary": "The award amendment extends contingent supply risk, not actual share supply. The latest completed tape is a downside session and does not identify forced buying. Delayed short interest is now outside the freshness gate."
   },
-  "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The latest completed session still shows an abnormal downside move. A modest provider volume revision did not change its interpretation. The November 30 short count is delayed and not elevated; Monday intraday data, options feedback, representative borrow stress and actual ATM sales are not established.",
+  "thesisDirection": "WEAKENED",
+  "interpretation": "Longer conditional option availability weakens a constrained-float squeeze thesis. No actual CEO award or ATM issuance, mechanical short covering, or dealer feedback is established. Tuesday intraday evidence is not used.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -31,7 +31,7 @@
       "positioningElevated": false,
       "positioningRising": true,
       "directCoveringEvidence": false,
-      "fresh": true
+      "fresh": false
     },
     "borrow": {
       "stressed": null,
@@ -44,7 +44,7 @@
     },
     "market": {
       "abnormalVolume": true,
-      "priceAcceleration": true,
+      "priceAcceleration": false,
       "severeDislocation": null
     },
     "catalyst": {
@@ -56,19 +56,24 @@
   },
   "market": {
     "status": "OBSERVED",
-    "condition": "ABNORMAL_DOWNSIDE_TAPE",
-    "last": 20.8,
-    "dayChangePct": -17.55846214823622,
-    "dayVolume": 35829872,
-    "referenceAverageVolume": 7203858.2,
-    "relativeVolume": 4.973705895543585,
-    "monthToDateChangePct": -18.65467344544388,
-    "sessionHigh": 22.99,
-    "sessionLow": 20.75,
-    "volumePercentile20": 1,
-    "absoluteReturnPercentile20": 1,
+    "condition": "ABNORMAL_VOLUME_DOWNSIDE",
+    "last": 20.17,
+    "dayChangePct": -3.028846153846154,
+    "dayVolume": 13016092,
+    "referenceAverageVolume": 8781642.9,
+    "relativeVolume": 1.4821932693254924,
+    "monthToDateChangePct": -21.118498240125138,
+    "sessionHigh": 21.13,
+    "sessionLow": 20.03,
+    "volumePercentile20": 0.9,
+    "absoluteReturnPercentile20": 0.8947368421052632,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-11",
+        "close": 20.8,
+        "volume": 35829872
+      },
       {
         "date": "2026-12-10",
         "close": 25.23,
@@ -163,20 +168,15 @@
         "date": "2026-11-13",
         "close": 25.85,
         "volume": 9118957
-      },
-      {
-        "date": "2026-11-12",
-        "close": 25.62,
-        "volume": 4274178
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 11 remained the latest completed regular session at the time of retrieval: USD 20.80, down 17.56%. The same provider revised volume to 35,829,872. Monday intraday data and causal claims are excluded.",
-    "observedAt": "2026-12-14T19:44:50.000Z"
+    "note": "December 14 completed regular-session close USD 20.17, down 3.03% on 13,016,092 shares. December 15 regular session was still open at retrieval and is excluded.",
+    "observedAt": "2026-12-15T20:01:14.000Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
-    "condition": "RISING_FRESH",
+    "condition": "RISING_STALE",
     "reportedShares": 43516112,
     "effectiveDate": "2026-11-30",
     "publishedDate": "2026-12-09",
@@ -190,7 +190,7 @@
       5.68
     ],
     "directCoveringEvidence": false,
-    "note": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering."
+    "note": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering. The 15-day effective-date freshness window is now exceeded; rechecking the same settlement does not refresh it."
   },
   "borrowPressure": {
     "status": "UNAVAILABLE",
@@ -377,22 +377,23 @@
     "atmSharesSoldLastSixMonths": 0,
     "repurchaseAuthorization": 2000000000,
     "repurchasesUsed": 0,
-    "note": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence."
+    "note": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence. A December 15 8-K discloses an extension of the shareholder-approval window for the existing CEO award to 36 months after its January 6, 2026 grant. The originally disclosed options cover up to 171,537,327 shares at USD 20.66, subject to stockholder approval and performance terms. No exercise or issuance is shown; this is separate from the ATM."
   },
   "engines": [
     {
       "key": "short",
       "label": "Short pressure",
-      "condition": "Reported rise · delayed report within freshness gate",
-      "direction": "STRENGTHENING",
+      "condition": "Reported rise · effective date now stale",
+      "direction": "UNCHANGED",
       "status": "OBSERVED",
       "headline": "43.52M shares short at November 30, up 6.00%",
-      "interpretation": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering.",
+      "interpretation": "November 30 reported 43,516,112 shares short, up 6.00% from November 13. It equals 8.62% of SEC-reported December 3 shares outstanding, below the 20% gate. Secondary providers agree on the reported count; float and volume denominator definitions can differ. This is a delayed settlement snapshot, not proof of current stress or covering. The 15-day effective-date freshness window is now exceeded; rechecking the same settlement does not refresh it.",
       "sourceIds": [
         "short-chartexchange-2026-11-30-retrieved-2026-12-10",
         "short-marketbeat-2026-11-30-retrieved-2026-12-10",
         "short-finra-calendar-2026-12-10",
-        "short-chartexchange-2026-11-30-retrieved-2026-12-14"
+        "short-chartexchange-2026-11-30-retrieved-2026-12-14",
+        "short-chartexchange-2026-11-30-retrieved-2026-12-15"
       ]
     },
     {
@@ -420,15 +421,16 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Abnormal volume and absolute move · downside",
+      "condition": "Completed-session downside · evidence remeasured",
       "direction": "UNCHANGED",
       "status": "OBSERVED",
-      "headline": "USD 20.80 on 35.83M shares; down 17.56% Friday",
-      "interpretation": "Friday remains the latest completed session; the provider revised volume to 35,829,872. The revision did not change the abnormal volume or absolute-return gates. Tape does not prove covering, dealer feedback or actual ATM issuance.",
+      "headline": "USD 20.17, down 3.03%, on 13.02M shares",
+      "interpretation": "December 14 completed regular-session close USD 20.17, down 3.03% on 13,016,092 shares. December 15 regular session was still open at retrieval and is excluded.",
       "sourceIds": [
         "market-stockanalysis-2026-12-11-retrieved-2026-12-12",
         "market-stockanalysis-2026-12-11-retrieved-2026-12-13",
-        "market-stockanalysis-2026-12-11-retrieved-2026-12-14"
+        "market-stockanalysis-2026-12-11-retrieved-2026-12-14",
+        "market-stockanalysis-2026-12-14-retrieved-2026-12-15"
       ]
     },
     {
@@ -454,8 +456,8 @@
       "condition": "Opposing · material potential ATM supply",
       "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "New ATM prospectus covers up to 600M shares",
-      "interpretation": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence.",
+      "headline": "Longer approval window for conditional CEO options",
+      "interpretation": "On December 10 GameStop filed a prospectus supplement for potential sales through Jefferies of up to 600 million shares. The maximum is about 119% of the December 3 share count, but the filing does not show shares sold. Expired warrants are not revived; the USD 2.8B convertible principal at October 31 and authorized capacity remain opposing evidence. A December 15 8-K discloses an extension of the shareholder-approval window for the existing CEO award to 36 months after its January 6, 2026 grant. The originally disclosed options cover up to 171,537,327 shares at USD 20.66, subject to stockholder approval and performance terms. No exercise or issuance is shown; this is separate from the ATM.",
       "sourceIds": [
         "sec-gme-424b5-2026-12-10-retrieved-2026-12-11",
         "sec-gme-8k-2026-12-10-retrieved-2026-12-11",
@@ -464,7 +466,9 @@
         "gme-note-exchange-2026-09-03",
         "gme-warrant-expiry-reminder-2026-10-19",
         "gme-warrant-expiration-company-retrieved-2026-10-31",
-        "gme-warrant-expiration-sec-retrieved-2026-10-31"
+        "gme-warrant-expiration-sec-retrieved-2026-10-31",
+        "sec-gme-ceo-award-amendment-2026-12-15",
+        "sec-gme-ceo-award-original-2026-01-07"
       ]
     }
   ],
@@ -508,13 +512,15 @@
   ],
   "whatChanged": {
     "strengthening": [],
-    "weakening": [],
+    "weakening": [
+      "The existing CEO award remains eligible for shareholder approval for longer, keeping a material contingent supply path open.",
+      "The November 30 short-interest settlement aged out of the 15-day freshness gate."
+    ],
     "unchanged": [
-      "The Friday close and model gates remain unchanged after the provider volume revision. The November 30 settled short count was rechecked.",
-      "The December 10 offering filing establishes potential, not actual, additional supply."
+      "Prior ATM maximum remains potential rather than verified issuance."
     ],
     "unknown": [
-      "Monday regular-session close was not yet available. No comparable Cboe options series or representative borrow quote was verified. SEC and investor-relations coverage was incomplete; actual ATM sales and short covering remain unverified."
+      "Shareholder approval, award vesting or exercise, ATM sales, current representative borrow, and fresh comparable options history were not verified."
     ]
   },
   "theses": [
@@ -533,7 +539,8 @@
         "No direct covering evidence",
         "Borrow channel unknown",
         "Convertible and authorized-share capacity still weaken supply constraint",
-        "A December 10 prospectus covers potential sales through Jefferies of up to 600 million shares; issuance is not established."
+        "A December 10 prospectus covers potential sales through Jefferies of up to 600 million shares; issuance is not established.",
+        "The approval window for the existing, performance-based CEO options was extended. No share issuance was reported."
       ]
     },
     {
@@ -595,7 +602,8 @@
     "The move persists only as a corporate repricing with normal liquidity and no positioning stress.",
     "Conversion, ATM issuance, transaction financing, or disclosed warrant exercises materially expand tradeable supply.",
     "Options activity normalizes and no feedback-demand evidence emerges.",
-    "Watch future official issuance, proceeds or share-count disclosures for evidence that ATM capacity has become actual supply."
+    "Watch future official issuance, proceeds or share-count disclosures for evidence that ATM capacity has become actual supply.",
+    "Update the contingent supply assessment after an official stockholder vote, revised award terms or actual issuance disclosure."
   ],
   "upcomingCatalysts": [],
   "historicalComparison": {
@@ -1095,17 +1103,6 @@
       "limitations": "Confirms up to 600 million shares under the existing May 2024 sales agreement; does not establish sales."
     },
     {
-      "id": "market-stockanalysis-2026-12-10-retrieved-2026-12-11",
-      "name": "Stock Analysis GameStop completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "tier": 3,
-      "kind": "market",
-      "effectiveAt": "2026-12-10T21:00:00Z",
-      "observedAt": "2026-12-11T19:56:39.000Z",
-      "freshness": "RECENT",
-      "limitations": "Uses previous completed regular session from the same series as the baseline. Excludes the December 11 session while it is open. Volume differs between providers; price and volume do not establish covering."
-    },
-    {
       "id": "market-stockanalysis-2026-12-11-retrieved-2026-12-12",
       "name": "Stock Analysis GameStop completed regular-session history",
       "url": "https://stockanalysis.com/stocks/gme/history/",
@@ -1148,6 +1145,50 @@
       "effectiveAt": "2026-11-30T00:00:00Z",
       "freshness": "RECENT",
       "limitations": "Same delayed settlement reported on the retrieved table. Secondary transcription and provider-specific float/volume denominators; not live positioning or evidence of covering."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-14-retrieved-2026-12-15",
+      "name": "Stock Analysis GameStop completed regular-session history",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-15T20:01:14.000Z",
+      "effectiveAt": "2026-12-14T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "December 14 is the final completed session selected for this observation; exclude December 15 intraday prints. Tape does not identify covering, dealer feedback, or issuance."
+    },
+    {
+      "id": "short-chartexchange-2026-11-30-retrieved-2026-12-15",
+      "name": "ChartExchange November 30 settled short interest",
+      "url": "https://chartexchange.com/symbol/nyse-gme/short-interest/",
+      "kind": "short_interest",
+      "tier": 3,
+      "observedAt": "2026-12-15T20:01:14.000Z",
+      "effectiveAt": "2026-11-30T00:00:00Z",
+      "freshness": "STALE",
+      "limitations": "Secondary transcription of delayed settlement. Rechecking does not refresh effective date. Float and days-to-cover denominators differ."
+    },
+    {
+      "id": "sec-gme-ceo-award-amendment-2026-12-15",
+      "name": "SEC GameStop 8-K and award amendment, accepted December 15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000086/gme-20261214.htm",
+      "kind": "capital_structure",
+      "tier": 1,
+      "observedAt": "2026-12-15T20:01:14.000Z",
+      "effectiveAt": "2026-12-15T11:42:39Z",
+      "freshness": "RECENT",
+      "limitations": "Amendment extends the stockholder approval deadline; it does not establish a vote, exercise, or issuance."
+    },
+    {
+      "id": "sec-gme-ceo-award-original-2026-01-07",
+      "name": "SEC-filed GameStop original CEO award announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000004/pressrelease-rclti.htm",
+      "kind": "capital_structure",
+      "tier": 1,
+      "observedAt": "2026-12-15T20:01:14.000Z",
+      "effectiveAt": "2026-01-07T00:00:00Z",
+      "freshness": "HISTORICAL",
+      "limitations": "Historical original award size and strike, not a new grant or current issuance."
     }
   ]
 }
