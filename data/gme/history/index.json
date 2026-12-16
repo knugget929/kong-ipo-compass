@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:01:14.000Z",
+  "updatedAt": "2026-12-16T19:37:11.030Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "state": "DORMANT",
+      "previousState": "ATTENTION",
+      "transitionKind": "STATE_TRANSITION",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "Completed-session activity no longer meets Attention gates",
+      "snapshot": "2026-12-16.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-15",
       "state": "ATTENTION",
