@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": 32,
+  "revision": 33,
   "historyLimit": 30,
   "items": [
+    {
+      "id": "2026-12-17-ai-management-2-4",
+      "publishedAt": "2026-12-17",
+      "title": "Kong AI Management 2.4 adds model routing and centralized governance",
+      "impact": "positive",
+      "significance": "meaningful",
+      "thesisDecision": "MAINTAIN",
+      "scoreDelta": 0
+    },
     {
       "id": "2026-11-24-kong-operator-2-4-on-premises",
       "publishedAt": "2026-11-24",

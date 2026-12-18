@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 105,
-  "lastCheckedAt": "2026-12-16T19:37:11.030Z",
-  "status": "NO_MATERIAL_CHANGE",
+  "revision": 106,
+  "lastCheckedAt": "2026-12-18T06:36:46Z",
+  "status": "MATERIAL_CHANGE",
   "thesisDecision": "MAINTAIN",
-  "summary": "Routine check completed; no material evidence change."
+  "summary": "Kong announced AI Management 2.4; thesis maintained."
 }
