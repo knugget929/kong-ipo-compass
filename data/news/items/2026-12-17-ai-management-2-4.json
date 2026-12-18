@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "id": "2026-12-17-ai-management-2-4",
+  "publishedAt": "2026-12-17",
+  "title": "Kong AI Management 2.4 adds model routing and centralized governance",
+  "impact": "positive",
+  "significance": "meaningful",
+  "thesisDecision": "MAINTAIN",
+  "scoreDelta": 0,
+  "summary": "Expanded enterprise AI gateway capabilities could support adoption and Konnect expansion, but disclosures do not establish an incremental financial contribution.",
+  "confirmed": [
+    "Kong announced Intelligent Routing for model selection and Policies in Konnect for centralized policy enforcement.",
+    "Kong announced advanced AI observability and coding-harness gateway integration."
+  ],
+  "uncertain": [
+    "Paid adoption, incremental revenue, margins and retention were not quantified.",
+    "The announcement does not verify a secondary transaction, financing, IPO filing or diluted share count; valuation assumptions are unchanged."
+  ],
+  "sources": [
+    {
+      "label": "Kong — AI Management 2.4",
+      "url": "https://www.konghq.com/blog/product-releases/ai-management-2-4"
+    },
+    {
+      "label": "Kong — Policies in Konnect",
+      "url": "https://konghq.com/blog/product-releases/policies-in-konnect"
+    }
+  ]
+}
