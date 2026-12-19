@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T19:37:11.030Z",
+  "updatedAt": "2026-12-19T06:33:04Z",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "state": "ATTENTION",
+      "previousState": "DORMANT",
+      "transitionKind": "STATE_TRANSITION",
+      "thesisDirection": "MATERIALLY_UNCHANGED",
+      "title": "Heavy December 18 volume moves GME to Attention",
+      "snapshot": "2026-12-19.json",
+      "importantEventIds": []
+    },
     {
       "date": "2026-12-16",
       "state": "DORMANT",
