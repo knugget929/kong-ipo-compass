@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-18T06:36:46Z",
-  "lastSuccessfulSnapshotAt": "2026-12-16T19:37:11.030Z",
-  "runKind": "ROUTINE_UPDATE",
+  "lastAttemptAt": "2026-12-19T06:33:04Z",
+  "lastSuccessfulSnapshotAt": "2026-12-19T06:33:04Z",
+  "runKind": "STATE_TRANSITION",
   "status": "DEGRADED",
-  "summary": "The December 17 regular-session close was near $21.24, but the two accessible historical feeds reported materially different volumes (7.82M versus 9.42M shares), and the exchange history did not resolve the discrepancy during this check. Cboe did not supply a comparable timestamped options baseline; representative borrow remains unavailable. SEC filings were checked; delayed short-interest transcriptions do not refresh the effective date. The last validated observation is preserved.",
+  "summary": "December 18 completed-session market evidence was refreshed and cross-checked; unusually heavy volume advances the deterministic state to Attention. Comparable options, representative borrow and fresh settled short interest remain unavailable; no direct covering, dealer feedback or new issuance was verified.",
   "providers": [
     {
       "key": "market",
-      "status": "CONFLICTING",
-      "lastSuccessAt": "2026-12-16T19:37:11.030Z"
+      "status": "OK",
+      "lastSuccessAt": "2026-12-19T06:33:04Z"
     },
     {
       "key": "options",
@@ -18,7 +18,7 @@
     },
     {
       "key": "sec",
-      "status": "OK",
+      "status": "STALE",
       "lastSuccessAt": "2026-12-16T19:37:11.030Z"
     },
     {

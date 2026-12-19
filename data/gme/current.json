@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "revision": 32,
+  "revision": 33,
   "symbol": "GME",
-  "observedAt": "2026-12-16T19:37:11.030Z",
-  "snapshotDate": "2026-12-16",
+  "observedAt": "2026-12-19T06:33:04Z",
+  "snapshotDate": "2026-12-19",
   "state": {
-    "key": "DORMANT",
-    "level": 0,
-    "label": "Dormant",
+    "key": "ATTENTION",
+    "level": 1,
+    "label": "Attention",
     "gates": [
-      "no material demand anomaly",
-      "no independently confirmed positioning stress"
+      "an abnormal or thesis-relevant observation",
+      "insufficient independent confirmation for pressure"
     ],
     "confidence": {
       "key": "MEDIUM",
       "label": "Medium",
       "reason": "Coverage is broad, but at least one structural signal is delayed or stale."
     },
-    "previous": "ATTENTION",
+    "previous": "DORMANT",
     "transitionKind": "STATE_TRANSITION",
-    "summary": "The last completed session fell below the abnormal-volume and return gates. Previously reported short interest is stale, and comparable options and representative borrow remain unavailable. No direct covering was verified."
+    "summary": "December 18 volume clears the abnormal-activity gate, but the price return does not clear its gate. Delayed short interest and missing options and representative borrow evidence do not establish squeeze pressure."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The December 15 close rose but no longer met the monitor's activity gates; that is not independent evidence of forced buying. The previously filed ATM capacity and conditional CEO award remain potential supply, not proof of issuance.",
+  "interpretation": "Friday's heavier volume warrants Attention, not a squeeze. Previously disclosed ATM capacity is an opposing supply factor; the filing is not evidence that shares were actually issued.",
   "engineInputs": {
     "attention": {
-      "abnormal": false
+      "abnormal": true
     },
     "short": {
       "positioningElevated": false,
@@ -43,7 +43,7 @@
       "feedbackDemandObserved": null
     },
     "market": {
-      "abnormalVolume": false,
+      "abnormalVolume": true,
       "priceAcceleration": false,
       "severeDislocation": null
     },
@@ -56,19 +56,34 @@
   },
   "market": {
     "status": "OBSERVED",
-    "condition": "BELOW_ABNORMAL_VOLUME_GATE",
-    "last": 20.64,
-    "dayChangePct": 2.3301933564700006,
-    "dayVolume": 8953214,
-    "referenceAverageVolume": 8976499.65,
-    "relativeVolume": 0.997405932055041,
-    "monthToDateChangePct": -19.28040672663277,
-    "sessionHigh": 21.26,
-    "sessionLow": 20.1,
-    "volumePercentile20": 0.7,
-    "absoluteReturnPercentile20": 0.6842105263157895,
+    "condition": "ABNORMAL_VOLUME_WITHOUT_PRICE_ACCELERATION",
+    "last": 21.43,
+    "dayChangePct": 0.9420631182289085,
+    "dayVolume": 22103883,
+    "referenceAverageVolume": 9490143.1,
+    "relativeVolume": 2.3291411696415834,
+    "monthToDateChangePct": -16.19084865076261,
+    "sessionHigh": 21.6,
+    "sessionLow": 21.01,
+    "volumePercentile20": 0.95,
+    "absoluteReturnPercentile20": 0.3157894736842105,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-17",
+        "close": 21.23,
+        "volume": 9429904
+      },
+      {
+        "date": "2026-12-16",
+        "close": 20.85,
+        "volume": 8997650
+      },
+      {
+        "date": "2026-12-15",
+        "close": 20.64,
+        "volume": 8953214
+      },
       {
         "date": "2026-12-14",
         "close": 20.17,
@@ -153,26 +168,11 @@
         "date": "2026-11-19",
         "close": 26.93,
         "volume": 18265159
-      },
-      {
-        "date": "2026-11-18",
-        "close": 26.53,
-        "volume": 7717855
-      },
-      {
-        "date": "2026-11-17",
-        "close": 25.36,
-        "volume": 4727002
-      },
-      {
-        "date": "2026-11-16",
-        "close": 25.6,
-        "volume": 4663042
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "December 15 completed regular session: USD 20.64, up 2.33% on 8,953,214 shares. The 16th remained in progress and is excluded. Neither the tape nor delayed short interest identifies forced buying.",
-    "observedAt": "2026-12-16T19:37:11.030Z"
+    "note": "December 18 regular session closed at USD 21.43, up 0.94%, on 22.10M shares in the S&P Global Market Intelligence history. A second feed shows 22.08M; neither tape identifies forced buying. The 20-session window is consistently drawn from that first provider; December 17 volumes previously conflicted and the December 18 high-volume gate is not sensitive to that lower alternate volume.",
+    "observedAt": "2026-12-19T06:33:04Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -421,14 +421,14 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Completed-session volume below the abnormal threshold",
-      "direction": "WEAKENING",
+      "condition": "Abnormal volume without an abnormal absolute return",
+      "direction": "STRENGTHENING",
       "status": "OBSERVED",
-      "headline": "USD 20.64, up 2.33% on 8.95M shares",
-      "interpretation": "December 15 completed regular session: USD 20.64, up 2.33% on 8,953,214 shares. The 16th remained in progress and is excluded. Neither the tape nor delayed short interest identifies forced buying.",
+      "headline": "USD 21.43, up 0.94% on roughly 22.1M shares",
+      "interpretation": "December 18 regular session closed at USD 21.43, up 0.94%, on 22.10M shares in the S&P Global Market Intelligence history. A second feed shows 22.08M; neither tape identifies forced buying. The 20-session window is consistently drawn from that first provider; December 17 volumes previously conflicted and the December 18 high-volume gate is not sensitive to that lower alternate volume.",
       "sourceIds": [
-        "market-stockanalysis-2026-12-14-retrieved-2026-12-15",
-        "market-stockanalysis-2026-12-15-retrieved-2026-12-16"
+        "market-stockanalysis-2026-12-18-retrieved-2026-12-19",
+        "market-stocktitan-2026-12-18-retrieved-2026-12-19"
       ]
     },
     {
@@ -509,10 +509,10 @@
     }
   ],
   "whatChanged": {
-    "strengthening": [],
-    "weakening": [
-      "The latest completed session fell below the activity gate that supported the previous classification."
+    "strengthening": [
+      "December 18 volume was above the 90th-percentile activity gate."
     ],
+    "weakening": [],
     "unchanged": [
       "November 30 settled short interest is still outside the freshness window.",
       "Existing ATM authorization and conditional CEO award are not evidence of actual issuance."
@@ -579,7 +579,7 @@
     }
   ],
   "next": {
-    "forwardState": "ATTENTION",
+    "forwardState": "PRESSURE",
     "forward": [
       "Sustained abnormal price and volume, not a one-session reaction.",
       "Repeated options observations establishing that call activity is abnormal versus its own recent history.",
@@ -1112,17 +1112,6 @@
       "limitations": "Same delayed settlement reported on the retrieved table. Secondary transcription and provider-specific float/volume denominators; not live positioning or evidence of covering."
     },
     {
-      "id": "market-stockanalysis-2026-12-14-retrieved-2026-12-15",
-      "name": "Stock Analysis GameStop completed regular-session history",
-      "url": "https://stockanalysis.com/stocks/gme/history/",
-      "kind": "market",
-      "tier": 3,
-      "observedAt": "2026-12-15T20:01:14.000Z",
-      "effectiveAt": "2026-12-14T21:00:00Z",
-      "freshness": "RECENT",
-      "limitations": "December 14 is the final completed session selected for this observation; exclude December 15 intraday prints. Tape does not identify covering, dealer feedback, or issuance."
-    },
-    {
       "id": "short-chartexchange-2026-11-30-retrieved-2026-12-15",
       "name": "ChartExchange November 30 settled short interest",
       "url": "https://chartexchange.com/symbol/nyse-gme/short-interest/",
@@ -1165,6 +1154,28 @@
       "effectiveAt": "2026-12-15T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Uses the last completed regular session; December 16 was still open. Consolidated-volume transcriptions may differ slightly across vendors. The tape does not identify who traded, dealer feedback, or actual issuer sales."
+    },
+    {
+      "id": "market-stockanalysis-2026-12-18-retrieved-2026-12-19",
+      "name": "Stock Analysis / S&P Global Market Intelligence — completed GME session and 20 prior sessions",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-19T06:33:04Z",
+      "effectiveAt": "2026-12-18T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Single internally consistent historical series. Market tape does not identify covering, dealer flows or actual share issuance. Separate provider corroborates close and approximate volume."
+    },
+    {
+      "id": "market-stocktitan-2026-12-18-retrieved-2026-12-19",
+      "name": "Stock Titan — December 18 completed regular-session cross-check",
+      "url": "https://www.stocktitan.net/overview/GME/",
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-19T06:33:04Z",
+      "effectiveAt": "2026-12-18T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Secondary display confirms USD 21.43 at close and volume of 22,076,965; exact vendor totals differ slightly."
     }
   ]
 }
