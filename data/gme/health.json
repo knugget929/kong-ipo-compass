@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-19T06:33:04Z",
-  "lastSuccessfulSnapshotAt": "2026-12-19T06:33:04Z",
-  "runKind": "STATE_TRANSITION",
+  "lastAttemptAt": "2026-12-20T06:39:14Z",
+  "lastSuccessfulSnapshotAt": "2026-12-20T06:39:14Z",
+  "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "December 18 completed-session market evidence was refreshed and cross-checked; unusually heavy volume advances the deterministic state to Attention. Comparable options, representative borrow and fresh settled short interest remain unavailable; no direct covering, dealer feedback or new issuance was verified.",
+  "summary": "Sunday recheck verified Friday's completed market observation. Comparable options, current delayed short interest and representative borrow remain missing or stale. No new mechanism change; existing supply evidence remains dated.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-19T06:33:04Z"
+      "lastSuccessAt": "2026-12-20T06:39:14Z"
     },
     {
       "key": "options",
