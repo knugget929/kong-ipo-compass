@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-20T06:39:14Z",
-  "lastSuccessfulSnapshotAt": "2026-12-20T06:39:14Z",
+  "lastAttemptAt": "2026-12-21T06:47:37Z",
+  "lastSuccessfulSnapshotAt": "2026-12-21T06:47:37Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Sunday recheck verified Friday's completed market observation. Comparable options, current delayed short interest and representative borrow remain missing or stale. No new mechanism change; existing supply evidence remains dated.",
+  "summary": "Monday pre-open reread verified Friday’s completed market observation. Comparable fresh options and borrow are unavailable; delayed short interest and existing issuer evidence remain dated. No newly verified change in mechanism.",
   "providers": [
     {
       "key": "market",
       "status": "OK",
-      "lastSuccessAt": "2026-12-20T06:39:14Z"
+      "lastSuccessAt": "2026-12-21T06:47:37Z"
     },
     {
       "key": "options",
