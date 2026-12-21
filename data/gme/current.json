@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 34,
+  "revision": 35,
   "symbol": "GME",
-  "observedAt": "2026-12-20T06:39:14Z",
-  "snapshotDate": "2026-12-20",
+  "observedAt": "2026-12-21T06:47:37Z",
+  "snapshotDate": "2026-12-21",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -19,10 +19,10 @@
     },
     "previous": "ATTENTION",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "Friday volume still clears the attention threshold but has not been followed by a new trading session. No new evidence of short covering, dealer feedback, or tighter borrow."
+    "summary": "Friday's volume still clears the Attention gate. The Monday pre-open reread adds no new regular-session tape and does not establish covering, dealer feedback or tighter borrow."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The weekend reread preserves Attention from Friday's higher volume. It does not show changes to squeeze pressure; previously disclosed potential ATM supply remains unverified as issuance.",
+  "interpretation": "The latest completed session remains Friday. Higher volume supports Attention but not an increase in squeeze pressure; potential ATM capacity remains an opposing factor, without verified issuance.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -171,8 +171,8 @@
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "Sunday recheck corroborated the December 18 regular close of USD 21.43 on about 22.1M shares. No new regular trading session. Reference window and session metrics unchanged.",
-    "observedAt": "2026-12-20T06:39:14Z"
+    "note": "Monday's pre-open recheck confirmed the December 18 regular close of USD 21.43 on 22,103,883 shares in the primary series. No new completed regular session; the reference window and session metrics are unchanged.",
+    "observedAt": "2026-12-21T06:47:37Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -425,10 +425,9 @@
       "direction": "UNCHANGED",
       "status": "OBSERVED",
       "headline": "USD 21.43, up 0.94% on roughly 22.1M shares",
-      "interpretation": "Sunday recheck corroborated the December 18 regular close of USD 21.43 on about 22.1M shares. No new regular trading session. Reference window and session metrics unchanged.",
+      "interpretation": "Monday's pre-open recheck confirmed the December 18 regular close of USD 21.43 on 22,103,883 shares in the primary series. No new completed regular session; the reference window and session metrics are unchanged.",
       "sourceIds": [
-        "market-stockanalysis-weekend-recheck-2026-12-20",
-        "market-stocktitan-weekend-recheck-2026-12-20"
+        "market-stockanalysis-preopen-recheck-2026-12-21"
       ]
     },
     {
@@ -512,7 +511,7 @@
     "strengthening": [],
     "weakening": [],
     "unchanged": [
-      "No new regular session; the Friday market observation was rechecked.",
+      "Monday pre-open reread confirmed Friday’s completed regular-session observation; there is no new regular-session tape.",
       "Previously recorded short-interest and potential-supply evidence remains date-limited."
     ],
     "unknown": [
@@ -1185,6 +1184,17 @@
       "effectiveAt": "2026-12-18T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Weekend reread of Friday's completed regular session, not new trading; volume cannot identify short covering or dealer hedging."
+    },
+    {
+      "id": "market-stockanalysis-preopen-recheck-2026-12-21",
+      "name": "Stock Analysis / S&P Global Market Intelligence — December 18 completed GME session",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-21T06:47:37Z",
+      "effectiveAt": "2026-12-18T21:00:00Z",
+      "freshness": "RECENT",
+      "limitations": "Reread of the most recent completed regular session before the next U.S. session, not new trading. The tape does not identify covering, dealer positioning or issuer sales."
     }
   ]
 }
