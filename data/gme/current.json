@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 35,
+  "revision": 36,
   "symbol": "GME",
-  "observedAt": "2026-12-21T06:47:37Z",
-  "snapshotDate": "2026-12-21",
+  "observedAt": "2026-12-22T06:09:18Z",
+  "snapshotDate": "2026-12-22",
   "state": {
     "key": "ATTENTION",
     "level": 1,
@@ -19,10 +19,10 @@
     },
     "previous": "ATTENTION",
     "transitionKind": "ROUTINE_UPDATE",
-    "summary": "Friday's volume still clears the Attention gate. The Monday pre-open reread adds no new regular-session tape and does not establish covering, dealer feedback or tighter borrow."
+    "summary": "The large absolute return keeps the market attention gate open even though the volume anomaly faded. The evidence does not establish squeeze pressure."
   },
   "thesisDirection": "MATERIALLY_UNCHANGED",
-  "interpretation": "The latest completed session remains Friday. Higher volume supports Attention but not an increase in squeeze pressure; potential ATM capacity remains an opposing factor, without verified issuance.",
+  "interpretation": "The Friday volume anomaly did not persist. Monday’s price decline is not evidence of short covering or forced buying. Potential ATM supply remains a counterweight; actual issuance is unverified.",
   "engineInputs": {
     "attention": {
       "abnormal": true
@@ -43,8 +43,8 @@
       "feedbackDemandObserved": null
     },
     "market": {
-      "abnormalVolume": true,
-      "priceAcceleration": false,
+      "abnormalVolume": false,
+      "priceAcceleration": true,
       "severeDislocation": null
     },
     "catalyst": {
@@ -56,19 +56,24 @@
   },
   "market": {
     "status": "OBSERVED",
-    "condition": "ABNORMAL_VOLUME_WITHOUT_PRICE_ACCELERATION",
-    "last": 21.43,
-    "dayChangePct": 0.9420631182289085,
-    "dayVolume": 22103883,
-    "referenceAverageVolume": 9490143.1,
-    "relativeVolume": 2.3291411696415834,
-    "monthToDateChangePct": -16.19084865076261,
-    "sessionHigh": 21.6,
-    "sessionLow": 21.01,
-    "volumePercentile20": 0.95,
-    "absoluteReturnPercentile20": 0.3157894736842105,
+    "condition": "ABNORMAL_ABSOLUTE_RETURN_WITHOUT_ABNORMAL_VOLUME",
+    "last": 20.32,
+    "dayChangePct": -5.179654689687352,
+    "dayVolume": 7561990,
+    "referenceAverageVolume": 9682079.25,
+    "relativeVolume": 0.7810295500318282,
+    "monthToDateChangePct": -20.531873289010562,
+    "sessionHigh": 21.55,
+    "sessionLow": 20.26,
+    "volumePercentile20": 0.45,
+    "absoluteReturnPercentile20": 0.9473684210526315,
     "referenceWindowSessions": 20,
     "referenceSessions": [
+      {
+        "date": "2026-12-18",
+        "close": 21.43,
+        "volume": 22103882
+      },
       {
         "date": "2026-12-17",
         "close": 21.23,
@@ -163,16 +168,11 @@
         "date": "2026-11-20",
         "close": 26.66,
         "volume": 9674346
-      },
-      {
-        "date": "2026-11-19",
-        "close": 26.93,
-        "volume": 18265159
       }
     ],
     "severeDislocationEvidence": null,
-    "note": "Monday's pre-open recheck confirmed the December 18 regular close of USD 21.43 on 22,103,883 shares in the primary series. No new completed regular session; the reference window and session metrics are unchanged.",
-    "observedAt": "2026-12-21T06:47:37Z"
+    "note": "December 21 closed at USD 20.32, down 5.18% on 7.56M shares in the primary series. Volume was 0.78 times the prior 20-session average. The absolute move clears the attention percentile; volume does not. Price movement cannot establish covering or dealer feedback.",
+    "observedAt": "2026-12-22T06:09:18Z"
   },
   "shortPressure": {
     "status": "OBSERVED",
@@ -421,13 +421,14 @@
     {
       "key": "market",
       "label": "Market pressure",
-      "condition": "Abnormal volume without an abnormal absolute return",
-      "direction": "UNCHANGED",
+      "condition": "Large absolute move; ordinary volume",
+      "direction": "WEAKENED",
       "status": "OBSERVED",
-      "headline": "USD 21.43, up 0.94% on roughly 22.1M shares",
-      "interpretation": "Monday's pre-open recheck confirmed the December 18 regular close of USD 21.43 on 22,103,883 shares in the primary series. No new completed regular session; the reference window and session metrics are unchanged.",
+      "headline": "USD 20.32, down 5.18% on 7.56M shares",
+      "interpretation": "December 21 closed at USD 20.32, down 5.18% on 7.56M shares in the primary series. Volume was 0.78 times the prior 20-session average. The absolute move clears the attention percentile; volume does not. Price movement cannot establish covering or dealer feedback.",
       "sourceIds": [
-        "market-stockanalysis-preopen-recheck-2026-12-21"
+        "market-stockanalysis-2026-12-21-retrieved-2026-12-22",
+        "market-chartexchange-2026-12-21-retrieved-2026-12-22"
       ]
     },
     {
@@ -509,13 +510,14 @@
   ],
   "whatChanged": {
     "strengthening": [],
-    "weakening": [],
+    "weakening": [
+      "Friday’s abnormal-volume reading did not persist in Monday’s completed session."
+    ],
     "unchanged": [
-      "Monday pre-open reread confirmed Friday’s completed regular-session observation; there is no new regular-session tape.",
-      "Previously recorded short-interest and potential-supply evidence remains date-limited."
+      "Delayed short interest and potential share supply remain dated; no independently verified new squeeze mechanism."
     ],
     "unknown": [
-      "A representative current borrow feed, comparable options history, direct covering and issuer sales remain unverified."
+      "Representative current borrow, comparable options history, issuer sales and direct covering remain unverified."
     ]
   },
   "theses": [
@@ -1195,6 +1197,28 @@
       "effectiveAt": "2026-12-18T21:00:00Z",
       "freshness": "RECENT",
       "limitations": "Reread of the most recent completed regular session before the next U.S. session, not new trading. The tape does not identify covering, dealer positioning or issuer sales."
+    },
+    {
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-22T06:09:18Z",
+      "effectiveAt": "2026-12-21T21:00:00Z",
+      "freshness": "RECENT",
+      "id": "market-stockanalysis-2026-12-21-retrieved-2026-12-22",
+      "name": "Stock Analysis / S&P Global Market Intelligence — December 21 and prior 20 regular sessions",
+      "url": "https://stockanalysis.com/stocks/gme/history/",
+      "limitations": "Preserved completed-session prices and volume from one consistent series. Does not identify short covering, issuer sales, or dealer flows."
+    },
+    {
+      "kind": "market",
+      "tier": 3,
+      "observedAt": "2026-12-22T06:09:18Z",
+      "effectiveAt": "2026-12-21T21:00:00Z",
+      "freshness": "RECENT",
+      "id": "market-chartexchange-2026-12-21-retrieved-2026-12-22",
+      "name": "ChartExchange — December 21 closing price and volume cross-check",
+      "url": "https://chartexchange.com/symbol/nyse-gme/historical",
+      "limitations": "Confirms USD 20.32 and approximately 7.5M shares; exact volume varies modestly by source."
     }
   ]
 }
