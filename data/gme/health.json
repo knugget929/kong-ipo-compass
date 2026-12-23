@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-22T06:09:18Z",
+  "lastAttemptAt": "2026-12-23T06:14:51Z",
   "lastSuccessfulSnapshotAt": "2026-12-22T06:09:18Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "Verified December 21 completed market tape. Fresh representative borrow and comparable options remain unavailable; delayed short interest and prior supply evidence were not refreshed.",
+  "summary": "December 22 close and volume conflict across Stock Analysis, ChartExchange and Yahoo; Nasdaq did not resolve the discrepancy. Comparable Cboe options and representative borrow unavailable. SEC, issuer and delayed short interest checks did not establish a complete refresh. Prior snapshot retained.",
   "providers": [
     {
       "key": "market",
-      "status": "OK",
+      "status": "CONFLICTING",
       "lastSuccessAt": "2026-12-22T06:09:18Z"
     },
     {
