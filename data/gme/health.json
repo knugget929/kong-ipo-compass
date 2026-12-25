@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-24T06:30:15Z",
+  "lastAttemptAt": "2026-12-25T06:10:38Z",
   "lastSuccessfulSnapshotAt": "2026-12-22T06:09:18Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "December 23 close and volume differ across Stock Analysis, ChartExchange and Yahoo. No resolving Nasdaq tape, comparable Cboe options or representative borrow coverage. EDGAR, investor relations and delayed short interest checks do not complete a new snapshot; prior observations retained.",
+  "summary": "December 24 abbreviated session: Stock Analysis and ChartExchange disagree on close and volume; Yahoo volume also differs. No resolving Nasdaq data, comparable Cboe chain or representative borrow coverage. EDGAR and issuer checks and delayed December 15 short interest do not establish a fresh complete observation. Prior snapshot retained.",
   "providers": [
     {
       "key": "market",
