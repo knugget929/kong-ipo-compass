@@ -1,5 +1,7 @@
 # Thesis Watches Agent Operating Contract
 
+Codex defaults to GPT-6.3 Astra with high reasoning for development and delegated work (`.codex/config.toml`). Use the validation tier for the actual change. Keep scheduled research, market data and deployment settings separate from coding preferences.
+
 Act on recorded priorities and continue the next safe task. The product owner supplies direction, not routine scheduling or PR approval.
 
 Read `docs/BUILD_PLAN.md`, `docs/ORCHESTRATION.md`, `docs/SITE_RETENTION.md`, `.project/WORK_QUEUE.yaml`, `.project/PROJECT_STATE.json`, and `.project/REVIEW_POLICY.yaml` before an orchestration cycle. Reconcile repository and hosting reality before trusting stale prose.
