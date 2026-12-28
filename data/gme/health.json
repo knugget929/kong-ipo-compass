@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-27T06:17:33Z",
+  "lastAttemptAt": "2026-12-28T06:47:22Z",
   "lastSuccessfulSnapshotAt": "2026-12-22T06:09:18Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "December 24 close agrees at USD 22.22 but published volumes differ and Nasdaq data did not resolve the conflict. Cboe excerpts lack comparable options coverage. One broker cannot establish market-wide borrow. Indexed SEC and issuer material and delayed December 15 short interest do not support a complete refresh. Prior snapshot retained.",
+  "summary": "December 24 close USD 22.22; reported volumes 5,889,285 to 5,896,117 unresolved by Nasdaq. Incomplete Cboe chain, single-broker availability and delayed December 15 short interest limit coverage. Indexed SEC and company releases checked. No new snapshot; prior observations retained.",
   "providers": [
     {
       "key": "market",
