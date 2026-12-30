@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-29T06:52:50Z",
+  "lastAttemptAt": "2026-12-30T06:16:34Z",
   "lastSuccessfulSnapshotAt": "2026-12-22T06:09:18Z",
   "runKind": "ROUTINE_UPDATE",
   "status": "DEGRADED",
-  "summary": "December 28 Stock Analysis USD 21.50 on 6,034,937 shares vs ChartExchange USD 21.64 on 5,879,253. Nasdaq unavailable; Cboe chain incomplete. December 15 short interest is delayed; one broker is not market-wide. Limited EDGAR and issuer coverage. Previous snapshot retained.",
+  "summary": "December 29 close USD 21.11; volumes conflict (3,213,638 ChartExchange vs 3,218,578 Stock Analysis). Nasdaq unavailable, Cboe options incomplete. Delayed December 15 short interest and single-broker data cannot establish current positioning. Limited SEC and issuer coverage. Prior snapshot retained.",
   "providers": [
     {
       "key": "market",
